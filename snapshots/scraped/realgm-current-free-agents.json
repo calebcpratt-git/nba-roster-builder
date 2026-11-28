@@ -1239,13 +1239,6 @@
   "birdRights": "full-bird"
  },
  {
-  "name": "Lawson Lovering",
-  "position": "C",
-  "priorTeam": "LAL",
-  "faType": "U",
-  "birdRights": null
- },
- {
   "name": "Kyle Lowry",
   "position": "PG",
   "priorTeam": "PHI",
@@ -1669,13 +1662,6 @@
   "name": "Drew Peterson",
   "position": "PF",
   "priorTeam": "CHI",
-  "faType": "U",
-  "birdRights": null
- },
- {
-  "name": "Kevin Porter, Jr.",
-  "position": "G-F",
-  "priorTeam": "MIL",
   "faType": "U",
   "birdRights": null
  },

@@ -50,15 +50,15 @@
       "failed": []
     },
     "salaryswish-players": {
-      "total": 11,
+      "total": 10,
       "failed": []
     }
   },
   "rescuedSources": [],
   "unresolved": {
     "before": {
-      "draft-year": 79,
-      "acquisition": 263,
+      "draft-year": 80,
+      "acquisition": 261,
       "guarantees": 3,
       "signing": 10,
       "awards": 1,
@@ -71,35 +71,21 @@
       "guarantees": 3,
       "signing": 10,
       "awards": 1,
-      "name-bridge": 19,
+      "name-bridge": 18,
       "no-current-salary": 0
     },
-    "newUnresolved": 1,
-    "newByCategory": {
-      "draft-year": 1
-    },
-    "newRecords": {
-      "draft-year": [
-        {
-          "name": "Lawson Lovering",
-          "team": "MEM"
-        }
-      ],
-      "name-bridge": [
-        {
-          "name": "Lawson Lovering"
-        }
-      ]
-    }
+    "newUnresolved": 0,
+    "newByCategory": {},
+    "newRecords": {}
   },
-  "generatedAt": "2026-11-27T19:53:00.606Z",
+  "generatedAt": "2026-11-28T18:46:23.983Z",
   "warnings": [],
   "diffSummaries": [
-    "players: +1 -0 ~1 (of 526)",
+    "players: +0 -0 ~0 (of 527)",
     "draft-picks: +0 -0 ~0 (of 521)",
-    "contract-details: +1 -0 ~0 (of 518)",
+    "contract-details: +0 -0 ~0 (of 519)",
     "team-cap-state: +0 -0 ~0 (of 150)",
-    "free-agents: +1 -1 ~0 (of 343)",
+    "free-agents: +0 -1 ~0 (of 343)",
     "awards: +0 -0 ~0 (of 79)"
   ],
   "clean": true

@@ -1,18 +1,10 @@
 {
-  "added": [
-    {
-      "name": "Orlando Robinson",
-      "position": "C",
-      "priorTeam": "CHI",
-      "faType": "U",
-      "birdRights": null
-    }
-  ],
+  "added": [],
   "removed": [
     {
-      "name": "Lawson Lovering",
-      "position": "C",
-      "priorTeam": "LAL",
+      "name": "Kevin Porter, Jr.",
+      "position": "G-F",
+      "priorTeam": "MIL",
       "faType": "U",
       "birdRights": null
     }
