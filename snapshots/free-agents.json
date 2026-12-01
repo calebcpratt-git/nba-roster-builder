@@ -56,13 +56,6 @@
     "birdRights": "non-bird"
   },
   {
-    "name": "Thanasis Antetokounmpo",
-    "position": "SF",
-    "priorTeam": "MIL",
-    "faType": "U",
-    "birdRights": "non-bird"
-  },
-  {
     "name": "Cole Anthony",
     "position": "PG",
     "priorTeam": "PHO",
@@ -161,13 +154,6 @@
     "birdRights": "early-bird"
   },
   {
-    "name": "Nicolas Batum",
-    "position": "SG/SF",
-    "priorTeam": "LAC",
-    "faType": "U",
-    "birdRights": "early-bird"
-  },
-  {
     "name": "MarJon Beauchamp",
     "position": "SF",
     "priorTeam": "PHI",
@@ -187,13 +173,6 @@
     "priorTeam": "ATL",
     "faType": "U",
     "birdRights": null
-  },
-  {
-    "name": "Bismack Biyombo",
-    "position": "PF/C",
-    "priorTeam": "SAS",
-    "faType": "U",
-    "birdRights": "early-bird"
   },
   {
     "name": "Bismack Biyombo",
@@ -420,13 +399,6 @@
     "birdRights": null
   },
   {
-    "name": "Pat Connaughton",
-    "position": "SG",
-    "priorTeam": "CHO",
-    "faType": "U",
-    "birdRights": null
-  },
-  {
     "name": "Javonte Cooke",
     "position": "SG",
     "priorTeam": "POR",
@@ -481,13 +453,6 @@
     "priorTeam": "ORL",
     "faType": "U",
     "birdRights": null
-  },
-  {
-    "name": "Seth Curry",
-    "position": "PG",
-    "priorTeam": "GSW",
-    "faType": "U",
-    "birdRights": "non-bird"
   },
   {
     "name": "Seth Curry",
@@ -665,13 +630,6 @@
     "birdRights": null
   },
   {
-    "name": "Dante Exum",
-    "position": "SG",
-    "priorTeam": "WAS",
-    "faType": "U",
-    "birdRights": null
-  },
-  {
     "name": "Taye Fields",
     "position": "SG",
     "priorTeam": "PHI",
@@ -749,13 +707,6 @@
     "birdRights": null
   },
   {
-    "name": "Taj Gibson",
-    "position": "PF",
-    "priorTeam": "NOP",
-    "faType": "U",
-    "birdRights": null
-  },
-  {
     "name": "Keshon Gilbert",
     "position": "PG",
     "priorTeam": "ATL",
@@ -784,13 +735,6 @@
     "birdRights": null
   },
   {
-    "name": "Eric Gordon",
-    "position": "SG",
-    "priorTeam": "MEM",
-    "faType": "U",
-    "birdRights": null
-  },
-  {
     "name": "Jazian Gortman",
     "position": "PG",
     "priorTeam": "WAS",
@@ -803,13 +747,6 @@
     "priorTeam": "BOS",
     "faType": "U",
     "birdRights": null
-  },
-  {
-    "name": "Jeff Green",
-    "position": "PF",
-    "priorTeam": "HOU",
-    "faType": "U",
-    "birdRights": "full-bird"
   },
   {
     "name": "Jeff Green",
@@ -868,13 +805,6 @@
     "birdRights": null
   },
   {
-    "name": "Gary Harris",
-    "position": "SG",
-    "priorTeam": "DET",
-    "faType": "U",
-    "birdRights": null
-  },
-  {
     "name": "Kevon Harris",
     "position": "SG",
     "priorTeam": "HOU",
@@ -901,13 +831,6 @@
     "priorTeam": "SAC",
     "faType": "U",
     "birdRights": "non-bird"
-  },
-  {
-    "name": "Nigel Hayes-Davis",
-    "position": "SF",
-    "priorTeam": "MIL",
-    "faType": "U",
-    "birdRights": null
   },
   {
     "name": "Nigel Hayes-Davis",
@@ -1029,13 +952,6 @@
     "birdRights": "early-bird"
   },
   {
-    "name": "Joe Ingles",
-    "position": "F-G",
-    "priorTeam": "MIN",
-    "faType": "U",
-    "birdRights": "early-bird"
-  },
-  {
     "name": "M.J. Iraldi",
     "position": "SF",
     "priorTeam": "IND",
@@ -1081,13 +997,6 @@
     "name": "Basheer Jihad",
     "position": "PF",
     "priorTeam": "DET",
-    "faType": "U",
-    "birdRights": null
-  },
-  {
-    "name": "James Johnson",
-    "position": "PF",
-    "priorTeam": "IND",
     "faType": "U",
     "birdRights": null
   },
@@ -1232,13 +1141,6 @@
     "birdRights": null
   },
   {
-    "name": "Maxi Kleber",
-    "position": "PF",
-    "priorTeam": "LAL",
-    "faType": "U",
-    "birdRights": null
-  },
-  {
     "name": "Bobi Klintman",
     "position": "PF",
     "priorTeam": "DET",
@@ -1270,13 +1172,6 @@
     "name": "William Kyle III",
     "position": "PF",
     "priorTeam": "LAL",
-    "faType": "U",
-    "birdRights": null
-  },
-  {
-    "name": "Skal Labissiere",
-    "position": "F-C",
-    "priorTeam": "WAS",
     "faType": "U",
     "birdRights": null
   },
@@ -1340,20 +1235,6 @@
     "name": "Kevin Love",
     "position": "PF/C",
     "priorTeam": "UTA",
-    "faType": "U",
-    "birdRights": "full-bird"
-  },
-  {
-    "name": "Kevin Love",
-    "position": "PF/C",
-    "priorTeam": "UTA",
-    "faType": "U",
-    "birdRights": "full-bird"
-  },
-  {
-    "name": "Kyle Lowry",
-    "position": "PG",
-    "priorTeam": "PHI",
     "faType": "U",
     "birdRights": "full-bird"
   },
@@ -1482,13 +1363,6 @@
     "priorTeam": "OKC",
     "faType": "U",
     "birdRights": null
-  },
-  {
-    "name": "Doug McDermott",
-    "position": "SF",
-    "priorTeam": "SAC",
-    "faType": "U",
-    "birdRights": "early-bird"
   },
   {
     "name": "Doug McDermott",
@@ -1736,13 +1610,6 @@
     "birdRights": "full-bird"
   },
   {
-    "name": "Kelly Olynyk",
-    "position": "C/PF",
-    "priorTeam": "SAS",
-    "faType": "U",
-    "birdRights": "full-bird"
-  },
-  {
     "name": "Miye Oni",
     "position": "G-F",
     "priorTeam": "LAC",
@@ -1771,23 +1638,9 @@
     "birdRights": null
   },
   {
-    "name": "Chris Paul",
-    "position": "PG",
-    "priorTeam": "TOR",
-    "faType": "U",
-    "birdRights": null
-  },
-  {
     "name": "Cameron Payne",
     "position": "PG",
     "priorTeam": "PHI",
-    "faType": "U",
-    "birdRights": null
-  },
-  {
-    "name": "Elfrid Payton",
-    "position": "SG",
-    "priorTeam": "SAC",
     "faType": "U",
     "birdRights": null
   },
@@ -1815,13 +1668,6 @@
   {
     "name": "John Poulakidas",
     "position": "SG",
-    "priorTeam": "DAL",
-    "faType": "U",
-    "birdRights": null
-  },
-  {
-    "name": "Dwight Powell",
-    "position": "F-C",
     "priorTeam": "DAL",
     "faType": "U",
     "birdRights": null
@@ -1960,20 +1806,6 @@
     "birdRights": null
   },
   {
-    "name": "Terry Rozier",
-    "position": "PG",
-    "priorTeam": "MIA",
-    "faType": "U",
-    "birdRights": null
-  },
-  {
-    "name": "D'Angelo Russell",
-    "position": "PG",
-    "priorTeam": "MEM",
-    "faType": "U",
-    "birdRights": null
-  },
-  {
     "name": "D'Angelo Russell",
     "position": "PG",
     "priorTeam": "MEM",
@@ -1998,13 +1830,6 @@
     "name": "Nate Santos",
     "position": "SF",
     "priorTeam": "MIN",
-    "faType": "U",
-    "birdRights": null
-  },
-  {
-    "name": "Dario Saric",
-    "position": "F-C",
-    "priorTeam": "DET",
     "faType": "U",
     "birdRights": null
   },
@@ -2177,13 +2002,6 @@
     "birdRights": null
   },
   {
-    "name": "David Stockton",
-    "position": "PG",
-    "priorTeam": "PHO",
-    "faType": "U",
-    "birdRights": null
-  },
-  {
     "name": "Peter Suder",
     "position": "SG",
     "priorTeam": "CHI",
@@ -2240,23 +2058,9 @@
     "birdRights": "full-bird"
   },
   {
-    "name": "Garrett Temple",
-    "position": "SG",
-    "priorTeam": "TOR",
-    "faType": "U",
-    "birdRights": "full-bird"
-  },
-  {
     "name": "Dalen Terry",
     "position": "SF",
     "priorTeam": "OKC",
-    "faType": "U",
-    "birdRights": null
-  },
-  {
-    "name": "Cam Thomas",
-    "position": "PG",
-    "priorTeam": "MIL",
     "faType": "U",
     "birdRights": null
   },
@@ -2366,13 +2170,6 @@
     "birdRights": null
   },
   {
-    "name": "Jonas Valanciunas",
-    "position": "C",
-    "priorTeam": "DEN",
-    "faType": "U",
-    "birdRights": null
-  },
-  {
     "name": "Mohamed Wague",
     "position": "PF",
     "priorTeam": "UTA",
@@ -2455,13 +2252,6 @@
     "priorTeam": "LAC",
     "faType": "U",
     "birdRights": null
-  },
-  {
-    "name": "Russell Westbrook",
-    "position": "PG",
-    "priorTeam": "SAC",
-    "faType": "U",
-    "birdRights": "non-bird"
   },
   {
     "name": "Russell Westbrook",
@@ -2569,13 +2359,6 @@
     "birdRights": null
   },
   {
-    "name": "Guerschon Yabusele",
-    "position": "SF",
-    "priorTeam": "CHI",
-    "faType": "U",
-    "birdRights": null
-  },
-  {
     "name": "Cui Yongxi",
     "position": "SF",
     "priorTeam": "BRK",
@@ -2586,13 +2369,6 @@
     "name": "Jahmir Young",
     "position": "PG",
     "priorTeam": "LAL",
-    "faType": "U",
-    "birdRights": null
-  },
-  {
-    "name": "Omer Yurtseven",
-    "position": "C",
-    "priorTeam": "GSW",
     "faType": "U",
     "birdRights": null
   },

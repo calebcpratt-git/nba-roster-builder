@@ -7116,6 +7116,19 @@
  },
  {
   "bbrefId": null,
+  "name": "Cam Thomas",
+  "date": "2026-11-30",
+  "dateRaw": "Nov 30, 2026",
+  "method": "free-agent",
+  "toTeams": [
+   "UTA"
+  ],
+  "fromTeams": [],
+  "text": "Signed to Veteran Contract",
+  "flags": []
+ },
+ {
+  "bbrefId": null,
   "name": "Jonas Aidoo",
   "date": "2026-11-17",
   "dateRaw": "Nov 17, 2026",
@@ -7400,19 +7413,6 @@
   ],
   "fromTeams": [],
   "text": "Signed to Veteran Contract",
-  "flags": []
- },
- {
-  "bbrefId": null,
-  "name": "Tamar Bates",
-  "date": "2026-07-03",
-  "dateRaw": "Jul 3, 2026",
-  "method": "free-agent",
-  "toTeams": [
-   "UTA"
-  ],
-  "fromTeams": [],
-  "text": "Signed to Two-Way Contract",
   "flags": []
  },
  {

@@ -50,7 +50,7 @@
       "failed": []
     },
     "salaryswish-players": {
-      "total": 10,
+      "total": 11,
       "failed": []
     }
   },
@@ -66,26 +66,41 @@
       "no-current-salary": 0
     },
     "after": {
-      "draft-year": 80,
-      "acquisition": 261,
+      "draft-year": 81,
+      "acquisition": 260,
       "guarantees": 3,
       "signing": 10,
       "awards": 1,
-      "name-bridge": 18,
+      "name-bridge": 19,
       "no-current-salary": 0
     },
-    "newUnresolved": 0,
-    "newByCategory": {},
-    "newRecords": {}
+    "newUnresolved": 2,
+    "newByCategory": {
+      "draft-year": 1,
+      "name-bridge": 1
+    },
+    "newRecords": {
+      "draft-year": [
+        {
+          "name": "Cam Thomas",
+          "team": "UTA"
+        }
+      ],
+      "name-bridge": [
+        {
+          "name": "Cam Thomas"
+        }
+      ]
+    }
   },
-  "generatedAt": "2026-11-29T19:06:23.969Z",
+  "generatedAt": "2026-11-30T23:59:56.533Z",
   "warnings": [],
   "diffSummaries": [
-    "players: +0 -0 ~0 (of 527)",
+    "players: +1 -0 ~0 (of 527)",
     "draft-picks: +0 -0 ~0 (of 521)",
-    "contract-details: +0 -0 ~0 (of 519)",
+    "contract-details: +1 -0 ~0 (of 519)",
     "team-cap-state: +0 -0 ~0 (of 150)",
-    "free-agents: +31 -0 ~0 (of 342)",
+    "free-agents: +0 -32 ~0 (of 373)",
     "awards: +0 -0 ~0 (of 79)"
   ],
   "clean": true

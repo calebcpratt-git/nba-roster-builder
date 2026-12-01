@@ -16258,6 +16258,36 @@
     }
   },
   {
+    "name": "Cam Thomas",
+    "team": "UTA",
+    "salary": {
+      "2026-27": 2175301,
+      "2027-28": 2988178
+    },
+    "options": {},
+    "cashSalary": {
+      "2026-27": 2175301,
+      "2027-28": 2988178
+    },
+    "guaranteed": {
+      "2026-27": 2175301,
+      "2027-28": 2988178
+    },
+    "likelyIncentives": {
+      "2026-27": 0,
+      "2027-28": 0
+    },
+    "optionExercised": {},
+    "acquiredMethod": "Signed",
+    "acquisitionHistory": [
+      {
+        "date": "2026-11-30",
+        "method": "free-agent",
+        "team": "UTA"
+      }
+    ]
+  },
+  {
     "name": "Jonas Aidoo",
     "team": "UTA",
     "salary": {
