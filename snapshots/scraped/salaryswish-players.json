@@ -7061,6 +7061,20 @@
    }
   }
  },
+ "cam thomas": {
+  "team": "UTA",
+  "signedUnder": "minimum",
+  "incentives": {
+   "2026-27": {
+    "likely": 0,
+    "unlikely": 0
+   },
+   "2027-28": {
+    "likely": 0,
+    "unlikely": 0
+   }
+  }
+ },
  "jonas aidoo": {
   "team": "UTA",
   "signedUnder": null,

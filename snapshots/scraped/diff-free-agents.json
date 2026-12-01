@@ -1,5 +1,6 @@
 {
-  "added": [
+  "added": [],
+  "removed": [
     {
       "name": "Thanasis Antetokounmpo",
       "position": "SF",
@@ -216,8 +217,14 @@
       "priorTeam": "GSW",
       "faType": "U",
       "birdRights": null
+    },
+    {
+      "name": "Cam Thomas",
+      "position": "PG",
+      "priorTeam": "MIL",
+      "faType": "U",
+      "birdRights": null
     }
   ],
-  "removed": [],
   "changed": []
 }
