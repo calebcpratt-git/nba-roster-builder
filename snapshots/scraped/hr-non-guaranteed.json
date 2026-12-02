@@ -91,8 +91,8 @@
   "player": "Trendon Watford",
   "team": "New Orleans Pelicans",
   "fullAmount": null,
-  "partialAmount": 500000,
-  "status": "partial",
+  "partialAmount": null,
+  "status": "non-guaranteed",
   "exhibit10": false
  },
  {
@@ -101,6 +101,14 @@
   "fullAmount": null,
   "partialAmount": null,
   "status": "non-guaranteed",
+  "exhibit10": false
+ },
+ {
+  "player": "Kevin Porter Jr.",
+  "team": "Orlando Magic",
+  "fullAmount": null,
+  "partialAmount": 350000,
+  "status": "partial",
   "exhibit10": false
  },
  {
@@ -155,12 +163,12 @@
   "player": "Mo Bamba",
   "team": "Utah Jazz",
   "fullAmount": null,
-  "partialAmount": 500000,
-  "status": "partial",
+  "partialAmount": null,
+  "status": "non-guaranteed",
   "exhibit10": false
  },
  {
-  "player": "Tony Bradley",
+  "player": "Cam Thomas",
   "team": "Utah Jazz",
   "fullAmount": null,
   "partialAmount": null,

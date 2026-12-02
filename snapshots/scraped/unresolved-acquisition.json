@@ -810,6 +810,11 @@
   "method": "free-agent"
  },
  {
+  "name": "Tony Bradley",
+  "date": "2026-09-30",
+  "method": "free-agent"
+ },
+ {
   "name": "N'Faly Dante",
   "date": "2026-09-26",
   "method": "free-agent"
@@ -1208,6 +1213,11 @@
   "name": "Trey Jemison",
   "date": "2026-08-04",
   "method": "free-agent"
+ },
+ {
+  "name": "Tony Bradley",
+  "date": "2026-10-17",
+  "method": "waiver"
  },
  {
   "name": "Chance Moore",

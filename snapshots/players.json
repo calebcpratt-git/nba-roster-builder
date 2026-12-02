@@ -12366,15 +12366,15 @@
     "team": "ORL",
     "salary": {
       "2026-27": 2431769,
-      "2027-28": 3219450
+      "2027-28": 3450720
     },
     "options": {},
     "cashSalary": {
       "2026-27": 2431769,
-      "2027-28": 3219450
+      "2027-28": 3450720
     },
     "guaranteed": {
-      "2026-27": 0,
+      "2026-27": 350000,
       "2027-28": 0
     },
     "likelyIncentives": {
@@ -12389,7 +12389,13 @@
         "method": "free-agent",
         "team": "ORL"
       }
-    ]
+    ],
+    "guarantees": {
+      "2026-27": {
+        "status": "partial",
+        "amount": 350000
+      }
+    }
   },
   {
     "name": "Colin Castleton",
@@ -16222,32 +16228,35 @@
     "acquiredMethod": "Draft"
   },
   {
-    "name": "Tony Bradley",
+    "name": "Cam Thomas",
     "team": "UTA",
     "salary": {
-      "2026-27": 2449421
+      "2026-27": 2175301,
+      "2027-28": 3219451
     },
-    "options": {},
+    "options": {
+      "2027-28": "Team"
+    },
     "cashSalary": {
-      "2026-27": 3506659
+      "2026-27": 2175301,
+      "2027-28": 3219451
     },
     "guaranteed": {
-      "2026-27": 0
+      "2026-27": 2175301,
+      "2027-28": 0
     },
     "likelyIncentives": {
-      "2026-27": 0
+      "2026-27": 0,
+      "2027-28": 0
     },
-    "optionExercised": {},
-    "acquiredMethod": "Waivers claim",
+    "optionExercised": {
+      "2027-28": false
+    },
+    "acquiredMethod": "Signed",
     "acquisitionHistory": [
       {
-        "date": "2026-09-30",
+        "date": "2026-11-30",
         "method": "free-agent",
-        "team": "NYK"
-      },
-      {
-        "date": "2026-10-17",
-        "method": "waiver",
         "team": "UTA"
       }
     ],
@@ -16256,36 +16265,6 @@
         "status": "non-guaranteed"
       }
     }
-  },
-  {
-    "name": "Cam Thomas",
-    "team": "UTA",
-    "salary": {
-      "2026-27": 2175301,
-      "2027-28": 2988178
-    },
-    "options": {},
-    "cashSalary": {
-      "2026-27": 2175301,
-      "2027-28": 2988178
-    },
-    "guaranteed": {
-      "2026-27": 2175301,
-      "2027-28": 2988178
-    },
-    "likelyIncentives": {
-      "2026-27": 0,
-      "2027-28": 0
-    },
-    "optionExercised": {},
-    "acquiredMethod": "Signed",
-    "acquisitionHistory": [
-      {
-        "date": "2026-11-30",
-        "method": "free-agent",
-        "team": "UTA"
-      }
-    ]
   },
   {
     "name": "Jonas Aidoo",
