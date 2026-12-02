@@ -703,5 +703,24 @@
   "options": {},
   "optionsAccepted": {},
   "faYear": null
+ },
+ {
+  "name": "Tony Bradley",
+  "team": "UTA",
+  "section": "Waivers",
+  "status": null,
+  "acquiredMethod": null,
+  "terms": null,
+  "salary": {
+   "2026-27": 886741
+  },
+  "cashSalary": {
+   "2026-27": 886741
+  },
+  "guaranteed": {},
+  "likelyIncentives": {},
+  "options": {},
+  "optionsAccepted": {},
+  "faYear": null
  }
 ]
