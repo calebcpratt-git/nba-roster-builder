@@ -16,7 +16,8 @@
   "team": "ATL",
   "player": "Tony Bradley",
   "amount": 2500000,
-  "reason": "not-in-realgm-current-free-agents"
+  "reason": "name-matched-different-team",
+  "matchedPriorTeam": "UTA"
  },
  {
   "team": "ATL",

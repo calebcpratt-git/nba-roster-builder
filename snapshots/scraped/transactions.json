@@ -4725,6 +4725,21 @@
  },
  {
   "bbrefId": null,
+  "name": "Jalen Green",
+  "date": "2026-12-03",
+  "dateRaw": "Dec 3, 2026",
+  "method": "trade",
+  "toTeams": [
+   "NOP"
+  ],
+  "fromTeams": [
+   "PHX"
+  ],
+  "text": "Traded from PHX",
+  "flags": []
+ },
+ {
+  "bbrefId": null,
   "name": "Hunter Dickinson",
   "date": "2026-10-14",
   "dateRaw": "Oct 14, 2026",
@@ -4907,19 +4922,6 @@
   ],
   "fromTeams": [],
   "text": "Signed to Two-Way Contract",
-  "flags": []
- },
- {
-  "bbrefId": null,
-  "name": "Trendon Watford",
-  "date": "2026-08-17",
-  "dateRaw": "Aug 17, 2026",
-  "method": "free-agent",
-  "toTeams": [
-   "NOP"
-  ],
-  "fromTeams": [],
-  "text": "Signed to Veteran Contract",
   "flags": []
  },
  {
@@ -5851,6 +5853,21 @@
  },
  {
   "bbrefId": null,
+  "name": "Dejounte Murray",
+  "date": "2026-12-03",
+  "dateRaw": "Dec 3, 2026",
+  "method": "trade",
+  "toTeams": [
+   "PHO"
+  ],
+  "fromTeams": [
+   "NOP"
+  ],
+  "text": "Traded from NOP",
+  "flags": []
+ },
+ {
+  "bbrefId": null,
   "name": "Drew Timme",
   "date": "2026-10-19",
   "dateRaw": "Oct 19, 2026",
@@ -6107,19 +6124,6 @@
   ],
   "fromTeams": [],
   "text": "Signed to Two-Way Contract",
-  "flags": []
- },
- {
-  "bbrefId": null,
-  "name": "Koa Peat",
-  "date": "2026-07-01",
-  "dateRaw": "Jul 1, 2026",
-  "method": "free-agent",
-  "toTeams": [
-   "PHO"
-  ],
-  "fromTeams": [],
-  "text": "Signed to Rookie Scale Contract",
   "flags": []
  },
  {
@@ -7387,19 +7391,6 @@
   ],
   "fromTeams": [],
   "text": "Signed to Veteran Contract",
-  "flags": []
- },
- {
-  "bbrefId": null,
-  "name": "Trey Alexander",
-  "date": "2026-07-07",
-  "dateRaw": "Jul 7, 2026",
-  "method": "free-agent",
-  "toTeams": [
-   "UTA"
-  ],
-  "fromTeams": [],
-  "text": "Signed to Two-Way Contract",
   "flags": []
  },
  {
