@@ -50,6 +50,7 @@ export const FREE_AGENT_POOL: FreeAgentPoolEntry[] = [
   { name: 'B.J. Boston, Jr.', priorTeam: 'CHI', faType: 'unrestricted', position: 'SG' },
   { name: 'Chris Boucher', priorTeam: 'UTA', faType: 'unrestricted', position: 'PF' },
   { name: 'Nick Boyd', priorTeam: 'GSW', faType: 'unrestricted', position: 'PG' },
+  { name: 'Tony Bradley', priorTeam: 'UTA', faType: 'unrestricted', birdRights: 'non-bird', position: 'C-F' },
   { name: 'Pedro Bradshaw', priorTeam: 'DEN', faType: 'unrestricted', position: 'SF' },
   { name: 'Malaki Branham', priorTeam: 'ORL', faType: 'unrestricted', position: 'SF' },
   { name: 'Koby Brea', priorTeam: 'PHO', faType: 'unrestricted', position: 'SG' },

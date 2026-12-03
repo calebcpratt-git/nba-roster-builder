@@ -217,6 +217,13 @@
   "birdRights": null
  },
  {
+  "name": "Tony Bradley",
+  "position": "C-F",
+  "priorTeam": "UTA",
+  "faType": "U",
+  "birdRights": "non-bird"
+ },
+ {
   "name": "Pedro Bradshaw",
   "position": "SF",
   "priorTeam": "DEN",

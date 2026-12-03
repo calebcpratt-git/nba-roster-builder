@@ -10274,6 +10274,40 @@
     "acquiredMethod": "Draft"
   },
   {
+    "name": "Jalen Green",
+    "team": "NOP",
+    "salary": {
+      "2026-27": 36251166,
+      "2027-28": 36000000
+    },
+    "options": {
+      "2027-28": "Player"
+    },
+    "cashSalary": {
+      "2026-27": 36000000,
+      "2027-28": 36000000
+    },
+    "guaranteed": {
+      "2026-27": 36000000,
+      "2027-28": 36000000
+    },
+    "likelyIncentives": {
+      "2026-27": 0,
+      "2027-28": 0
+    },
+    "optionExercised": {
+      "2027-28": false
+    },
+    "acquiredMethod": "Trade",
+    "acquisitionHistory": [
+      {
+        "date": "2026-12-03",
+        "method": "trade",
+        "team": "NOP"
+      }
+    ]
+  },
+  {
     "name": "Jordan Poole",
     "team": "NOP",
     "salary": {
@@ -10290,33 +10324,6 @@
       "2026-27": 0
     },
     "optionExercised": {},
-    "acquiredMethod": "Trade"
-  },
-  {
-    "name": "Dejounte Murray",
-    "team": "NOP",
-    "salary": {
-      "2026-27": 32785071,
-      "2027-28": 30751504
-    },
-    "options": {
-      "2027-28": "Player"
-    },
-    "cashSalary": {
-      "2026-27": 28767536,
-      "2027-28": 30751504
-    },
-    "guaranteed": {
-      "2026-27": 28767536,
-      "2027-28": 30751504
-    },
-    "likelyIncentives": {
-      "2026-27": 0,
-      "2027-28": 0
-    },
-    "optionExercised": {
-      "2027-28": false
-    },
     "acquiredMethod": "Trade"
   },
   {
@@ -13039,22 +13046,22 @@
     "acquiredMethod": "Draft"
   },
   {
-    "name": "Jalen Green",
+    "name": "Dejounte Murray",
     "team": "PHO",
     "salary": {
-      "2026-27": 36251166,
-      "2027-28": 36000000
+      "2026-27": 32785071,
+      "2027-28": 30751504
     },
     "options": {
       "2027-28": "Player"
     },
     "cashSalary": {
-      "2026-27": 36000000,
-      "2027-28": 36000000
+      "2026-27": 28767536,
+      "2027-28": 30751504
     },
     "guaranteed": {
-      "2026-27": 36000000,
-      "2027-28": 36000000
+      "2026-27": 28767536,
+      "2027-28": 30751504
     },
     "likelyIncentives": {
       "2026-27": 0,
@@ -13063,7 +13070,14 @@
     "optionExercised": {
       "2027-28": false
     },
-    "acquiredMethod": "Trade"
+    "acquiredMethod": "Trade",
+    "acquisitionHistory": [
+      {
+        "date": "2026-12-03",
+        "method": "trade",
+        "team": "PHO"
+      }
+    ]
   },
   {
     "name": "Miles Bridges",

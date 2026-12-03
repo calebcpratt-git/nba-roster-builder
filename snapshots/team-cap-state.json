@@ -19,6 +19,11 @@
         "label": "Christian Koloko",
         "amount": 2200000,
         "kind": "free-agent"
+      },
+      {
+        "label": "Tony Bradley",
+        "amount": 2500000,
+        "kind": "free-agent"
       }
     ],
     "salaryCap": 165000000,
@@ -4724,18 +4729,18 @@
             "amount": 7500000
           }
         ],
-        "remaining": 5875150
+        "remaining": 4845052
       },
       "biAnnual": {
         "signings": [],
-        "remaining": 5477000
+        "remaining": 4845052
       }
     },
     "cashLedger": {
       "availableToSend": 7964000,
       "availableToReceive": 7575000
     },
-    "apronAddon": 6918801
+    "apronAddon": 4482804
   },
   {
     "team": "NOP",
@@ -4822,7 +4827,7 @@
     "taxLine": 210499000,
     "firstApron": 219450000,
     "secondApron": 233100000,
-    "apronAddon": 2603997
+    "apronAddon": 0
   },
   {
     "team": "NOP",
@@ -6227,7 +6232,7 @@
       "availableToSend": 1464000,
       "availableToReceive": 7964000
     },
-    "apronAddon": 0
+    "apronAddon": 2435997
   },
   {
     "team": "PHO",
@@ -6273,7 +6278,7 @@
     "taxLine": 210499000,
     "firstApron": 219450000,
     "secondApron": 233100000,
-    "apronAddon": 0
+    "apronAddon": 2603997
   },
   {
     "team": "PHO",

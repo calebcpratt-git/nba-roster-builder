@@ -4565,26 +4565,26 @@
   }
  },
  {
+  "name": "Jalen Green",
+  "signedUnder": "bird",
+  "incentives": {
+   "2026-27": {
+    "likely": 0,
+    "unlikely": 0
+   },
+   "2027-28": {
+    "likely": 0,
+    "unlikely": 0
+   }
+  }
+ },
+ {
   "name": "Jordan Poole",
   "signedUnder": "bird",
   "incentives": {
    "2026-27": {
     "likely": 0,
     "unlikely": 4250000
-   }
-  }
- },
- {
-  "name": "Dejounte Murray",
-  "signedUnder": "bird",
-  "incentives": {
-   "2026-27": {
-    "likely": 0,
-    "unlikely": 2435997
-   },
-   "2027-28": {
-    "likely": 0,
-    "unlikely": 2603997
    }
   }
  },
@@ -5710,16 +5710,16 @@
   }
  },
  {
-  "name": "Jalen Green",
+  "name": "Dejounte Murray",
   "signedUnder": "bird",
   "incentives": {
    "2026-27": {
     "likely": 0,
-    "unlikely": 0
+    "unlikely": 2435997
    },
    "2027-28": {
     "likely": 0,
-    "unlikely": 0
+    "unlikely": 2603997
    }
   }
  },

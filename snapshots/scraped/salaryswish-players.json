@@ -4465,6 +4465,20 @@
    }
   }
  },
+ "jalen green": {
+  "team": "NOP",
+  "signedUnder": "bird",
+  "incentives": {
+   "2026-27": {
+    "likely": 0,
+    "unlikely": 0
+   },
+   "2027-28": {
+    "likely": 0,
+    "unlikely": 0
+   }
+  }
+ },
  "jordan poole": {
   "team": "NOP",
   "signedUnder": "bird",
@@ -4472,20 +4486,6 @@
    "2026-27": {
     "likely": 0,
     "unlikely": 4250000
-   }
-  }
- },
- "dejounte murray": {
-  "team": "NOP",
-  "signedUnder": "bird",
-  "incentives": {
-   "2026-27": {
-    "likely": 0,
-    "unlikely": 2435997
-   },
-   "2027-28": {
-    "likely": 0,
-    "unlikely": 2603997
    }
   }
  },
@@ -5713,17 +5713,17 @@
    }
   }
  },
- "jalen green": {
+ "dejounte murray": {
   "team": "PHO",
   "signedUnder": "bird",
   "incentives": {
    "2026-27": {
     "likely": 0,
-    "unlikely": 0
+    "unlikely": 2435997
    },
    "2027-28": {
     "likely": 0,
-    "unlikely": 0
+    "unlikely": 2603997
    }
   }
  },

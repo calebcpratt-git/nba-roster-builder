@@ -12499,5 +12499,19 @@
    "method": "free-agent",
    "team": "UTA"
   }
+ ],
+ "jalen green": [
+  {
+   "date": "2026-12-03",
+   "method": "trade",
+   "team": "NOP"
+  }
+ ],
+ "dejounte murray": [
+  {
+   "date": "2026-12-03",
+   "method": "trade",
+   "team": "PHO"
+  }
  ]
 }
