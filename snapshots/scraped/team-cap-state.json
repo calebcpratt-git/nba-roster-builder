@@ -4719,7 +4719,7 @@
   ],
   "hardCapped": {
    "apron": 1,
-   "trigger": "Trade Salary Acquired: Sep 8 trade"
+   "trigger": "Trade Salary Acquired: Sep 8 trade Dec 3 trade"
   },
   "exceptionsUsed": {
    "nonTaxpayerMLE": {
@@ -6211,6 +6211,12 @@
     "amount": 2048492,
     "expires": "2027-02-05",
     "fromPlayer": "Nigel Hayes-Davis"
+   },
+   {
+    "id": "PHO-jalen-green-2026-12-03",
+    "amount": 3466095,
+    "expires": "2027-12-03",
+    "fromPlayer": "Jalen Green"
    }
   ],
   "hardCapped": {

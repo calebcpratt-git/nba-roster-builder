@@ -1,5 +1,312 @@
 {
   "added": [],
   "removed": [],
-  "changed": []
+  "changed": [
+    {
+      "before": {
+        "team": "NOP",
+        "season": "2026-27",
+        "deadMoney": [],
+        "capHolds": [
+          {
+            "label": "Hunter Dickinson",
+            "amount": 2200000,
+            "kind": "free-agent"
+          },
+          {
+            "label": "Josh Oduro",
+            "amount": 2200000,
+            "kind": "free-agent",
+            "birdRights": "early-bird"
+          },
+          {
+            "label": "Trey Alexander",
+            "amount": 2200000,
+            "kind": "free-agent"
+          },
+          {
+            "label": "Elfrid Payton",
+            "amount": 2500000,
+            "kind": "free-agent"
+          }
+        ],
+        "salaryCap": 165000000,
+        "taxLine": 201000000,
+        "firstApron": 209000000,
+        "secondApron": 222000000,
+        "heldTPEs": [
+          {
+            "id": "NOP-jose-alvarado-2026-02-05",
+            "amount": 4500000,
+            "expires": "2027-02-05",
+            "fromPlayer": "Jose Alvarado"
+          },
+          {
+            "id": "NOP-jordan-hawkins-2026-09-08",
+            "amount": 7021895,
+            "expires": "2027-09-08",
+            "fromPlayer": "Jordan Hawkins"
+          }
+        ],
+        "hardCapped": {
+          "apron": 1,
+          "trigger": "Trade Salary Acquired: Sep 8 trade"
+        },
+        "exceptionsUsed": {
+          "nonTaxpayerMLE": {
+            "signings": [
+              {
+                "player": "Bennedict Mathurin",
+                "amount": 7500000
+              }
+            ],
+            "remaining": 4845052
+          },
+          "biAnnual": {
+            "signings": [],
+            "remaining": 4845052
+          }
+        },
+        "cashLedger": {
+          "availableToSend": 7964000,
+          "availableToReceive": 7575000
+        },
+        "apronAddon": 4482804
+      },
+      "after": {
+        "team": "NOP",
+        "season": "2026-27",
+        "deadMoney": [],
+        "capHolds": [
+          {
+            "label": "Hunter Dickinson",
+            "amount": 2200000,
+            "kind": "free-agent"
+          },
+          {
+            "label": "Josh Oduro",
+            "amount": 2200000,
+            "kind": "free-agent",
+            "birdRights": "early-bird"
+          },
+          {
+            "label": "Trey Alexander",
+            "amount": 2200000,
+            "kind": "free-agent"
+          },
+          {
+            "label": "Elfrid Payton",
+            "amount": 2500000,
+            "kind": "free-agent"
+          }
+        ],
+        "salaryCap": 165000000,
+        "taxLine": 201000000,
+        "firstApron": 209000000,
+        "secondApron": 222000000,
+        "heldTPEs": [
+          {
+            "id": "NOP-jose-alvarado-2026-02-05",
+            "amount": 4500000,
+            "expires": "2027-02-05",
+            "fromPlayer": "Jose Alvarado"
+          },
+          {
+            "id": "NOP-jordan-hawkins-2026-09-08",
+            "amount": 7021895,
+            "expires": "2027-09-08",
+            "fromPlayer": "Jordan Hawkins"
+          }
+        ],
+        "hardCapped": {
+          "apron": 1,
+          "trigger": "Trade Salary Acquired: Sep 8 trade Dec 3 trade"
+        },
+        "exceptionsUsed": {
+          "nonTaxpayerMLE": {
+            "signings": [
+              {
+                "player": "Bennedict Mathurin",
+                "amount": 7500000
+              }
+            ],
+            "remaining": 4845052
+          },
+          "biAnnual": {
+            "signings": [],
+            "remaining": 4845052
+          }
+        },
+        "cashLedger": {
+          "availableToSend": 7964000,
+          "availableToReceive": 7575000
+        },
+        "apronAddon": 4482804
+      },
+      "fields": [
+        "hardCapped"
+      ]
+    },
+    {
+      "before": {
+        "team": "PHO",
+        "season": "2026-27",
+        "deadMoney": [
+          {
+            "player": "Nassir Little",
+            "amount": 3107143
+          },
+          {
+            "player": "E.J. Liddell",
+            "amount": 706898
+          },
+          {
+            "player": "Bradley Beal",
+            "amount": 19383010
+          }
+        ],
+        "capHolds": [
+          {
+            "label": "Amir Coffey",
+            "amount": 2500000,
+            "kind": "free-agent",
+            "birdRights": "non-bird"
+          },
+          {
+            "label": "Koby Brea",
+            "amount": 2200000,
+            "kind": "free-agent"
+          },
+          {
+            "label": "Isaiah Livers",
+            "amount": 2200000,
+            "kind": "free-agent",
+            "birdRights": "non-bird"
+          }
+        ],
+        "salaryCap": 165000000,
+        "taxLine": 201000000,
+        "firstApron": 209000000,
+        "secondApron": 222000000,
+        "heldTPEs": [
+          {
+            "id": "PHO-nick-richards-2026-02-05",
+            "amount": 5000000,
+            "expires": "2027-02-05",
+            "fromPlayer": "Nick Richards"
+          },
+          {
+            "id": "PHO-nigel-hayes-davis-2026-02-05",
+            "amount": 2048492,
+            "expires": "2027-02-05",
+            "fromPlayer": "Nigel Hayes-Davis"
+          }
+        ],
+        "hardCapped": {
+          "apron": 2,
+          "trigger": "Any MLE: Luke Kennard (Jul 14)"
+        },
+        "exceptionsUsed": {
+          "taxpayerMLE": {
+            "signings": [
+              {
+                "player": "Luke Kennard",
+                "amount": 6064000
+              }
+            ],
+            "remaining": 0
+          }
+        },
+        "cashLedger": {
+          "availableToSend": 1464000,
+          "availableToReceive": 7964000
+        },
+        "apronAddon": 2435997
+      },
+      "after": {
+        "team": "PHO",
+        "season": "2026-27",
+        "deadMoney": [
+          {
+            "player": "Nassir Little",
+            "amount": 3107143
+          },
+          {
+            "player": "E.J. Liddell",
+            "amount": 706898
+          },
+          {
+            "player": "Bradley Beal",
+            "amount": 19383010
+          }
+        ],
+        "capHolds": [
+          {
+            "label": "Amir Coffey",
+            "amount": 2500000,
+            "kind": "free-agent",
+            "birdRights": "non-bird"
+          },
+          {
+            "label": "Koby Brea",
+            "amount": 2200000,
+            "kind": "free-agent"
+          },
+          {
+            "label": "Isaiah Livers",
+            "amount": 2200000,
+            "kind": "free-agent",
+            "birdRights": "non-bird"
+          }
+        ],
+        "salaryCap": 165000000,
+        "taxLine": 201000000,
+        "firstApron": 209000000,
+        "secondApron": 222000000,
+        "heldTPEs": [
+          {
+            "id": "PHO-nick-richards-2026-02-05",
+            "amount": 5000000,
+            "expires": "2027-02-05",
+            "fromPlayer": "Nick Richards"
+          },
+          {
+            "id": "PHO-nigel-hayes-davis-2026-02-05",
+            "amount": 2048492,
+            "expires": "2027-02-05",
+            "fromPlayer": "Nigel Hayes-Davis"
+          },
+          {
+            "id": "PHO-jalen-green-2026-12-03",
+            "amount": 3466095,
+            "expires": "2027-12-03",
+            "fromPlayer": "Jalen Green"
+          }
+        ],
+        "hardCapped": {
+          "apron": 2,
+          "trigger": "Any MLE: Luke Kennard (Jul 14)"
+        },
+        "exceptionsUsed": {
+          "taxpayerMLE": {
+            "signings": [
+              {
+                "player": "Luke Kennard",
+                "amount": 6064000
+              }
+            ],
+            "remaining": 0
+          }
+        },
+        "cashLedger": {
+          "availableToSend": 1464000,
+          "availableToReceive": 7964000
+        },
+        "apronAddon": 2435997
+      },
+      "fields": [
+        "heldTPEs"
+      ]
+    }
+  ]
 }
