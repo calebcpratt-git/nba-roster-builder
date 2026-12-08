@@ -1,5 +1,21 @@
 {
-  "added": [],
-  "removed": [],
+  "added": [
+    {
+      "name": "Lawson Lovering",
+      "position": "C",
+      "priorTeam": "MEM",
+      "faType": "U",
+      "birdRights": null
+    }
+  ],
+  "removed": [
+    {
+      "name": "John Ukomadu",
+      "position": "SF",
+      "priorTeam": "DET",
+      "faType": "U",
+      "birdRights": null
+    }
+  ],
   "changed": []
 }

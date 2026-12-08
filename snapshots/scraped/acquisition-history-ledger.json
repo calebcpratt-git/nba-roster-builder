@@ -12513,5 +12513,17 @@
    "method": "trade",
    "team": "PHO"
   }
+ ],
+ "john ukomadu": [
+  {
+   "date": "2026-09-27",
+   "method": "free-agent",
+   "team": "DET"
+  },
+  {
+   "date": "2026-12-07",
+   "method": "free-agent",
+   "team": "WAS"
+  }
  ]
 }

@@ -355,11 +355,6 @@
   "method": "free-agent"
  },
  {
-  "name": "John Ukomadu",
-  "date": "2026-09-27",
-  "method": "free-agent"
- },
- {
   "name": "Bryson Warren",
   "date": "2026-09-27",
   "method": "free-agent"
@@ -1090,6 +1085,11 @@
   "method": "free-agent"
  },
  {
+  "name": "Mason Plumlee",
+  "date": "2026-11-11",
+  "method": "free-agent"
+ },
+ {
   "name": "David Muoka",
   "date": "2026-10-15",
   "method": "free-agent"
@@ -1275,6 +1275,11 @@
   "method": "free-agent"
  },
  {
+  "name": "Reece Beekman",
+  "date": "2026-10-17",
+  "method": "free-agent"
+ },
+ {
   "name": "Nolan Hickman",
   "date": "2026-10-17",
   "method": "free-agent"
@@ -1306,6 +1311,11 @@
  },
  {
   "name": "Trevor Keels",
+  "date": "2026-09-27",
+  "method": "free-agent"
+ },
+ {
+  "name": "Reece Beekman",
   "date": "2026-09-27",
   "method": "free-agent"
  },

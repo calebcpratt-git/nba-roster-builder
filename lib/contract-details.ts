@@ -466,7 +466,6 @@ export const CONTRACT_DETAILS: Record<string, ContractDetail> = {
   "Ben Simmons": { signedUnder: 'minimum', incentives: { "2026-27": { likely: 0, unlikely: 0 } } },
   "Maxime Raynaud": { signedUnder: 'rookie-scale', incentives: { "2026-27": { likely: 0, unlikely: 0 }, "2027-28": { likely: 0, unlikely: 0 } } },
   "Dylan Cardwell": { incentives: { "2026-27": { likely: 0, unlikely: 0 }, "2027-28": { likely: 0, unlikely: 0 }, "2028-29": { likely: 0, unlikely: 0 } } },
-  "Mason Plumlee": { signedUnder: 'minimum', incentives: { "2026-27": { likely: 0, unlikely: 0 } } },
   "Gabe Vincent": { signedUnder: 'minimum', incentives: { "2026-27": { likely: 0, unlikely: 0 } } },
   "Emanuel Sharp": { signedUnder: 'rookie-scale', incentives: { "2026-27": { likely: 0, unlikely: 0 }, "2027-28": { likely: 0, unlikely: 0 }, "2028-29": { likely: 0, unlikely: 0 } } },
   "Leaky Black": { incentives: { "2026-27": { likely: 0, unlikely: 0 } } },
@@ -536,8 +535,8 @@ export const CONTRACT_DETAILS: Record<string, ContractDetail> = {
   "Tristan Vukcevic": { incentives: { "2026-27": { likely: 0, unlikely: 0 }, "2027-28": { likely: 0, unlikely: 0 } } },
   "Justin Champagnie": { incentives: { "2026-27": { likely: 0, unlikely: 0 }, "2027-28": { likely: 0, unlikely: 0 } } },
   "Anthony Gill": { signedUnder: 'minimum', incentives: { "2026-27": { likely: 0, unlikely: 0 } } },
-  "Reece Beekman": { incentives: { "2026-27": { likely: 0, unlikely: 0 } } },
   "Felix Okpara": { incentives: { "2026-27": { likely: 0, unlikely: 0 } } },
+  "John Ukomadu": { incentives: { "2026-27": { likely: 0, unlikely: 0 } } },
   "Jamir Watkins": { incentives: { "2026-27": { likely: 0, unlikely: 0 } } },
 }
 // GENERATED:END

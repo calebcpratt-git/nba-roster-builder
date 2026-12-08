@@ -1246,6 +1246,13 @@
   "birdRights": "full-bird"
  },
  {
+  "name": "Lawson Lovering",
+  "position": "C",
+  "priorTeam": "MEM",
+  "faType": "U",
+  "birdRights": null
+ },
+ {
   "name": "Kyle Lowry",
   "position": "PG",
   "priorTeam": "PHI",
@@ -2145,13 +2152,6 @@
   "name": "Hunter Tyson",
   "position": "PF",
   "priorTeam": "BRK",
-  "faType": "U",
-  "birdRights": null
- },
- {
-  "name": "John Ukomadu",
-  "position": "SF",
-  "priorTeam": "DET",
   "faType": "U",
   "birdRights": null
  },

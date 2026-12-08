@@ -1,8 +1,28 @@
 {
-  "added": [],
+  "added": [
+    {
+      "name": "John Ukomadu",
+      "incentives": {
+        "2026-27": {
+          "likely": 0,
+          "unlikely": 0
+        }
+      }
+    }
+  ],
   "removed": [
     {
-      "name": "Lawson Lovering",
+      "name": "Mason Plumlee",
+      "signedUnder": "minimum",
+      "incentives": {
+        "2026-27": {
+          "likely": 0,
+          "unlikely": 0
+        }
+      }
+    },
+    {
+      "name": "Reece Beekman",
       "incentives": {
         "2026-27": {
           "likely": 0,
