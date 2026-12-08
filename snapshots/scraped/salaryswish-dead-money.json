@@ -705,6 +705,25 @@
   "faYear": null
  },
  {
+  "name": "Mason Plumlee",
+  "team": "SAC",
+  "section": "Waivers",
+  "status": null,
+  "acquiredMethod": null,
+  "terms": null,
+  "salary": {
+   "2026-27": 2139724
+  },
+  "cashSalary": {
+   "2026-27": 3386393
+  },
+  "guaranteed": {},
+  "likelyIncentives": {},
+  "options": {},
+  "optionsAccepted": {},
+  "faYear": null
+ },
+ {
   "name": "Tony Bradley",
   "team": "UTA",
   "section": "Waivers",
