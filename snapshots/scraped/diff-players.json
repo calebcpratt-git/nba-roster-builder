@@ -1,5 +1,42 @@
 {
   "added": [],
-  "removed": [],
+  "removed": [
+    {
+      "name": "Lawson Lovering",
+      "team": "MEM",
+      "salary": {
+        "2026-27": 125581
+      },
+      "options": {},
+      "cashSalary": {
+        "2026-27": 125581
+      },
+      "guaranteed": {
+        "2026-27": 125581
+      },
+      "likelyIncentives": {
+        "2026-27": 0
+      },
+      "optionExercised": {},
+      "acquiredMethod": "Signed",
+      "acquisitionHistory": [
+        {
+          "date": "2026-09-16",
+          "method": "free-agent",
+          "team": "MEM"
+        },
+        {
+          "date": "2026-10-28",
+          "method": "free-agent",
+          "team": "LAL"
+        },
+        {
+          "date": "2026-11-27",
+          "method": "free-agent",
+          "team": "MEM"
+        }
+      ]
+    }
+  ],
   "changed": []
 }

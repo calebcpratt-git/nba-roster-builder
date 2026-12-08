@@ -3860,8 +3860,8 @@
     "swapOption": null,
     "protections": null,
     "pickNumber": null,
-    "pickPool": null,
-    "rank": null
+    "pickPool": "Phoenix Suns",
+    "rank": "Negative, unspecified swap to PHX"
   },
   {
     "teamOwner": "New Orleans Pelicans",
@@ -3884,8 +3884,8 @@
     "swapOption": null,
     "protections": null,
     "pickNumber": null,
-    "pickPool": null,
-    "rank": null
+    "pickPool": "",
+    "rank": "---"
   },
   {
     "teamOwner": "New Orleans Pelicans",
@@ -3896,8 +3896,20 @@
     "swapOption": null,
     "protections": null,
     "pickNumber": null,
-    "pickPool": "",
-    "rank": "---"
+    "pickPool": "New Orleans Pelicans, Memphis Grizzlies",
+    "rank": "NOP unspecified 2nd round pick to MEM"
+  },
+  {
+    "teamOwner": "New Orleans Pelicans",
+    "year": 2033,
+    "round": "Second Round",
+    "teamFrom": null,
+    "swapOwner": null,
+    "swapOption": null,
+    "protections": null,
+    "pickNumber": null,
+    "pickPool": "New Orleans Pelicans, Memphis Grizzlies",
+    "rank": "NOP unspecified 2nd round pick swap to MEM"
   },
   {
     "teamOwner": "New York Knicks",
@@ -5024,8 +5036,20 @@
     "swapOption": null,
     "protections": null,
     "pickNumber": null,
-    "pickPool": "Phoenix Suns, Houston Rockets, Chicago Bulls, Minnesota Timberwolves",
-    "rank": "Less favorable of PHX and HOU then other to CHI (via PHX to MIN)"
+    "pickPool": "New Orleans Pelicans",
+    "rank": "then positive, unspecified swap from NOP"
+  },
+  {
+    "teamOwner": "Phoenix Suns",
+    "year": 2033,
+    "round": "Second Round",
+    "teamFrom": "New Orleans Pelicans",
+    "swapOwner": null,
+    "swapOption": null,
+    "protections": null,
+    "pickNumber": null,
+    "pickPool": null,
+    "rank": null
   },
   {
     "teamOwner": "Portland Trail Blazers",
