@@ -1378,7 +1378,8 @@
   "team": "SAS",
   "player": "Mason Plumlee",
   "amount": 2500000,
-  "reason": "not-in-realgm-current-free-agents"
+  "reason": "name-matched-different-team",
+  "matchedPriorTeam": "SAC"
  },
  {
   "team": "SAS",

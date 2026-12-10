@@ -1,5 +1,64 @@
 {
   "added": [],
   "removed": [],
-  "changed": []
+  "changed": [
+    {
+      "before": {
+        "teamOwner": "New Orleans Pelicans",
+        "year": 2032,
+        "round": "Second Round",
+        "teamFrom": null,
+        "swapOwner": null,
+        "swapOption": null,
+        "protections": null,
+        "pickNumber": null,
+        "pickPool": "Phoenix Suns",
+        "rank": "Negative, unspecified swap to PHX"
+      },
+      "after": {
+        "teamOwner": "New Orleans Pelicans",
+        "year": 2032,
+        "round": "Second Round",
+        "teamFrom": null,
+        "swapOwner": null,
+        "swapOption": null,
+        "protections": null,
+        "pickNumber": null,
+        "pickPool": "Phoenix Suns",
+        "rank": "Negative and unspecified swap to PHX"
+      },
+      "fields": [
+        "rank"
+      ]
+    },
+    {
+      "before": {
+        "teamOwner": "Phoenix Suns",
+        "year": 2032,
+        "round": "Second Round",
+        "teamFrom": null,
+        "swapOwner": null,
+        "swapOption": null,
+        "protections": null,
+        "pickNumber": null,
+        "pickPool": "New Orleans Pelicans",
+        "rank": "then positive, unspecified swap from NOP"
+      },
+      "after": {
+        "teamOwner": "Phoenix Suns",
+        "year": 2032,
+        "round": "Second Round",
+        "teamFrom": null,
+        "swapOwner": null,
+        "swapOption": null,
+        "protections": null,
+        "pickNumber": null,
+        "pickPool": "New Orleans Pelicans",
+        "rank": "then positive and unspecified swap from NOP"
+      },
+      "fields": [
+        "rank"
+      ]
+    }
+  ]
 }
