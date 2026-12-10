@@ -3861,7 +3861,7 @@
   "protections": null,
   "pickNumber": null,
   "pickPool": "Phoenix Suns",
-  "rank": "Negative, unspecified swap to PHX"
+  "rank": "Negative and unspecified swap to PHX"
  },
  {
   "teamOwner": "New Orleans Pelicans",
@@ -5037,7 +5037,7 @@
   "protections": null,
   "pickNumber": null,
   "pickPool": "New Orleans Pelicans",
-  "rank": "then positive, unspecified swap from NOP"
+  "rank": "then positive and unspecified swap from NOP"
  },
  {
   "teamOwner": "Phoenix Suns",
