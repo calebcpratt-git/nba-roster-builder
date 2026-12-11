@@ -1,5 +1,6 @@
 {
-  "added": [
+  "added": [],
+  "removed": [
     {
       "name": "Thanasis Antetokounmpo",
       "position": "SF",
@@ -13,13 +14,6 @@
       "priorTeam": "LAC",
       "faType": "U",
       "birdRights": "early-bird"
-    },
-    {
-      "name": "Reece Beekman",
-      "position": "PG",
-      "priorTeam": "WAS",
-      "faType": "U",
-      "birdRights": "non-bird"
     },
     {
       "name": "Bismack Biyombo",
@@ -155,13 +149,6 @@
       "birdRights": null
     },
     {
-      "name": "Mason Plumlee",
-      "position": "PF",
-      "priorTeam": "SAC",
-      "faType": "U",
-      "birdRights": null
-    },
-    {
       "name": "Dwight Powell",
       "position": "F-C",
       "priorTeam": "DAL",
@@ -225,6 +212,5 @@
       "birdRights": null
     }
   ],
-  "removed": [],
   "changed": []
 }
