@@ -414,7 +414,7 @@
   "teamFrom": "New York Knicks",
   "swapOwner": null,
   "swapOption": null,
-  "protections": null,
+  "protections": "1-16",
   "pickNumber": null,
   "pickPool": null,
   "rank": null
@@ -423,13 +423,13 @@
   "teamOwner": "Brooklyn Nets",
   "year": 2027,
   "round": "Second Round",
-  "teamFrom": "Los Angeles Lakers",
+  "teamFrom": null,
   "swapOwner": null,
   "swapOption": null,
-  "protections": "LAL if LAL conveys 1st round pick to UTH in 2027",
+  "protections": null,
   "pickNumber": null,
-  "pickPool": null,
-  "rank": null
+  "pickPool": "Brooklyn Nets, Dallas Mavericks, Washington Wizards, Milwaukee Bucks, Detroit Pistons",
+  "rank": "More favorable of BRK and DAL to WAS then other to MIL (via DAL to BRK to DET to MIL; via DET to WAS)"
  },
  {
   "teamOwner": "Brooklyn Nets",
@@ -466,18 +466,6 @@
   "pickNumber": null,
   "pickPool": "Washington Wizards, Brooklyn Nets, Philadelphia Sixers 9-30, Phoenix Suns, Milwaukee Bucks",
   "rank": "more favorable of (i) WAS and (ii) least / less favorable of BRK, PHL 9-30 and PHX to WAS then least favorable of all to PHX [WAS can then swap with MIL]"
- },
- {
-  "teamOwner": "Brooklyn Nets",
-  "year": 2028,
-  "round": "Second Round",
-  "teamFrom": null,
-  "swapOwner": null,
-  "swapOption": null,
-  "protections": null,
-  "pickNumber": null,
-  "pickPool": null,
-  "rank": null
  },
  {
   "teamOwner": "Brooklyn Nets",
@@ -526,18 +514,6 @@
   "pickNumber": null,
   "pickPool": null,
   "rank": null
- },
- {
-  "teamOwner": "Brooklyn Nets",
-  "year": 2029,
-  "round": "First Round",
-  "teamFrom": null,
-  "swapOwner": null,
-  "swapOption": null,
-  "protections": null,
-  "pickNumber": null,
-  "pickPool": "Dallas Mavericks, Phoenix Suns, Houston Rockets, Brooklyn Nets",
-  "rank": "Least favorable of DAL, PHX and HOU (via DAL and PHX to BRK; via DAL or PHX to HOU; via HOU swap for DAL or PHX);"
  },
  {
   "teamOwner": "Brooklyn Nets",
@@ -2372,8 +2348,8 @@
   "swapOption": null,
   "protections": null,
   "pickNumber": null,
-  "pickPool": "Houston Rockets, Dallas Mavericks, Phoenix Suns, Brooklyn Nets",
-  "rank": "Two most favorable of HOU, DAL and PHX then other to BRK (via DAL and PHX to BRK; via DAL or PHX to HOU; via HOU swap for DAL or PHX)"
+  "pickPool": "Houston Rockets, Dallas Mavericks, Phoenix Suns, New Orleans Pelicans, Brooklyn Nets",
+  "rank": "Two most favorable of HOU, DAL and PHX then other to NOP (via DAL and PHX to BRK; via DAL or PHX to HOU; via HOU swap for DAL or PHX)"
  },
  {
   "teamOwner": "Houston Rockets",
@@ -3741,7 +3717,19 @@
   "protections": null,
   "pickNumber": null,
   "pickPool": "New Orleans Pelicans, Milwaukee Bucks, Atlanta Hawks",
-  "rank": "More favorable of NOP and MIL then other to ATL if 5-30 or NOP and MIL if both 1-4 (via NOP)"
+  "rank": "More favorable of NOP and MIL then other to ATL if 5-30 or NOP and MIL if both 1-4 (via NOP);"
+ },
+ {
+  "teamOwner": "New Orleans Pelicans",
+  "year": 2027,
+  "round": "First Round",
+  "teamFrom": "New York Knicks",
+  "swapOwner": null,
+  "swapOption": null,
+  "protections": "17-30",
+  "pickNumber": null,
+  "pickPool": null,
+  "rank": null
  },
  {
   "teamOwner": "New Orleans Pelicans",
@@ -3754,6 +3742,18 @@
   "pickNumber": null,
   "pickPool": "New Orleans Pelicans, Portland Trail Blazers, Charlotte Hornets, Houston Rockets",
   "rank": "More favorable of NOP and POR to CHA then other to POR [POR may convey to HOU] (via NOP);"
+ },
+ {
+  "teamOwner": "New Orleans Pelicans",
+  "year": 2027,
+  "round": "Second Round",
+  "teamFrom": "Los Angeles Lakers",
+  "swapOwner": null,
+  "swapOption": null,
+  "protections": "LAL if LAL conveys 1st round pick to UTH in 2027 (via BRK);",
+  "pickNumber": null,
+  "pickPool": null,
+  "rank": null
  },
  {
   "teamOwner": "New Orleans Pelicans",
@@ -3781,6 +3781,18 @@
  },
  {
   "teamOwner": "New Orleans Pelicans",
+  "year": 2028,
+  "round": "Second Round",
+  "teamFrom": "Brooklyn Nets",
+  "swapOwner": null,
+  "swapOption": null,
+  "protections": null,
+  "pickNumber": null,
+  "pickPool": null,
+  "rank": null
+ },
+ {
+  "teamOwner": "New Orleans Pelicans",
   "year": 2029,
   "round": "First Round",
   "teamFrom": null,
@@ -3790,6 +3802,18 @@
   "pickNumber": null,
   "pickPool": null,
   "rank": null
+ },
+ {
+  "teamOwner": "New Orleans Pelicans",
+  "year": 2029,
+  "round": "First Round",
+  "teamFrom": null,
+  "swapOwner": null,
+  "swapOption": null,
+  "protections": null,
+  "pickNumber": null,
+  "pickPool": "Dallas Mavericks, Phoenix Suns, Houston Rockets, Brooklyn Nets",
+  "rank": "Least favorable of DAL, PHX and HOU (via DAL and PHX to BRK; via DAL or PHX to HOU; via HOU swap for DAL or PHX)"
  },
  {
   "teamOwner": "New Orleans Pelicans",
@@ -3910,6 +3934,30 @@
   "pickNumber": null,
   "pickPool": "New Orleans Pelicans, Memphis Grizzlies",
   "rank": "NOP unspecified 2nd round pick swap to MEM"
+ },
+ {
+  "teamOwner": "Brooklyn Nets",
+  "year": 2027,
+  "round": "First Round",
+  "teamFrom": "New York Knicks",
+  "swapOwner": null,
+  "swapOption": null,
+  "protections": "1-16",
+  "pickNumber": null,
+  "pickPool": null,
+  "rank": null
+ },
+ {
+  "teamOwner": "New Orleans Pelicans",
+  "year": 2027,
+  "round": "First Round",
+  "teamFrom": "New York Knicks",
+  "swapOwner": null,
+  "swapOption": null,
+  "protections": "17-30",
+  "pickNumber": null,
+  "pickPool": null,
+  "rank": null
  },
  {
   "teamOwner": "New York Knicks",

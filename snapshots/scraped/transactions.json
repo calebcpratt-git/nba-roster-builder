@@ -585,6 +585,36 @@
  },
  {
   "bbrefId": null,
+  "name": "Jordan Poole",
+  "date": "2026-12-11",
+  "dateRaw": "Dec 11, 2026",
+  "method": "trade",
+  "toTeams": [
+   "BRK"
+  ],
+  "fromTeams": [
+   "NOP"
+  ],
+  "text": "Traded from NOP",
+  "flags": []
+ },
+ {
+  "bbrefId": null,
+  "name": "Trey Murphy III",
+  "date": "2026-12-11",
+  "dateRaw": "Dec 11, 2026",
+  "method": "trade",
+  "toTeams": [
+   "BRK"
+  ],
+  "fromTeams": [
+   "NOP"
+  ],
+  "text": "Traded from NOP",
+  "flags": []
+ },
+ {
+  "bbrefId": null,
   "name": "Dion Brown",
   "date": "2026-10-08",
   "dateRaw": "Oct 8, 2026",
@@ -4725,6 +4755,36 @@
  },
  {
   "bbrefId": null,
+  "name": "Terance Mann",
+  "date": "2026-12-11",
+  "dateRaw": "Dec 11, 2026",
+  "method": "trade",
+  "toTeams": [
+   "NOP"
+  ],
+  "fromTeams": [
+   "BKN"
+  ],
+  "text": "Traded from BKN",
+  "flags": []
+ },
+ {
+  "bbrefId": null,
+  "name": "Michael Porter Jr.",
+  "date": "2026-12-11",
+  "dateRaw": "Dec 11, 2026",
+  "method": "trade",
+  "toTeams": [
+   "NOP"
+  ],
+  "fromTeams": [
+   "BKN"
+  ],
+  "text": "Traded from BKN",
+  "flags": []
+ },
+ {
+  "bbrefId": null,
   "name": "Jalen Green",
   "date": "2026-12-03",
   "dateRaw": "Dec 3, 2026",
@@ -4909,19 +4969,6 @@
    "MEM"
   ],
   "text": "Traded from MEM",
-  "flags": []
- },
- {
-  "bbrefId": null,
-  "name": "Malik Dia",
-  "date": "2026-08-18",
-  "dateRaw": "Aug 18, 2026",
-  "method": "free-agent",
-  "toTeams": [
-   "NOP"
-  ],
-  "fromTeams": [],
-  "text": "Signed to Two-Way Contract",
   "flags": []
  },
  {

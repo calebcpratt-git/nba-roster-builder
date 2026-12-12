@@ -533,13 +533,13 @@
    }
   }
  },
- "michael porter": {
+ "jordan poole": {
   "team": "BRK",
   "signedUnder": "bird",
   "incentives": {
    "2026-27": {
     "likely": 0,
-    "unlikely": 0
+    "unlikely": 4250000
    }
   }
  },
@@ -557,7 +557,7 @@
    }
   }
  },
- "terance mann": {
+ "trey murphy": {
   "team": "BRK",
   "signedUnder": "bird",
   "incentives": {
@@ -566,6 +566,10 @@
     "unlikely": 0
    },
    "2027-28": {
+    "likely": 0,
+    "unlikely": 0
+   },
+   "2028-29": {
     "likely": 0,
     "unlikely": 0
    }
@@ -4455,6 +4459,16 @@
    }
   }
  },
+ "michael porter": {
+  "team": "NOP",
+  "signedUnder": "bird",
+  "incentives": {
+   "2026-27": {
+    "likely": 0,
+    "unlikely": 0
+   }
+  }
+ },
  "jalen green": {
   "team": "NOP",
   "signedUnder": "bird",
@@ -4469,17 +4483,7 @@
    }
   }
  },
- "jordan poole": {
-  "team": "NOP",
-  "signedUnder": "bird",
-  "incentives": {
-   "2026-27": {
-    "likely": 0,
-    "unlikely": 4250000
-   }
-  }
- },
- "trey murphy": {
+ "terance mann": {
   "team": "NOP",
   "signedUnder": "bird",
   "incentives": {
@@ -4488,10 +4492,6 @@
     "unlikely": 0
    },
    "2027-28": {
-    "likely": 0,
-    "unlikely": 0
-   },
-   "2028-29": {
     "likely": 0,
     "unlikely": 0
    }
