@@ -532,7 +532,7 @@
    "availableToSend": 6644000,
    "availableToReceive": 4464000
   },
-  "apronAddon": 0
+  "apronAddon": 4250000
  },
  {
   "team": "BRK",
@@ -4729,18 +4729,18 @@
       "amount": 7500000
      }
     ],
-    "remaining": 4845052
+    "remaining": 7544000
    },
    "biAnnual": {
     "signings": [],
-    "remaining": 4845052
+    "remaining": 5477000
    }
   },
   "cashLedger": {
    "availableToSend": 7964000,
    "availableToReceive": 7575000
   },
-  "apronAddon": 4482804
+  "apronAddon": 232804
  },
  {
   "team": "NOP",

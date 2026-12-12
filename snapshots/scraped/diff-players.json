@@ -1,5 +1,234 @@
 {
   "added": [],
   "removed": [],
-  "changed": []
+  "changed": [
+    {
+      "before": {
+        "name": "Jordan Poole",
+        "team": "NOP",
+        "salary": {
+          "2026-27": 34044642
+        },
+        "options": {},
+        "cashSalary": {
+          "2026-27": 34044642
+        },
+        "guaranteed": {
+          "2026-27": 34044642
+        },
+        "likelyIncentives": {
+          "2026-27": 0
+        },
+        "optionExercised": {},
+        "acquiredMethod": "Trade"
+      },
+      "after": {
+        "name": "Jordan Poole",
+        "team": "BRK",
+        "salary": {
+          "2026-27": 34044642
+        },
+        "options": {},
+        "cashSalary": {
+          "2026-27": 34044642
+        },
+        "guaranteed": {
+          "2026-27": 34044642
+        },
+        "likelyIncentives": {
+          "2026-27": 0
+        },
+        "optionExercised": {},
+        "acquiredMethod": "Trade",
+        "acquisitionHistory": [
+          {
+            "date": "2026-12-11",
+            "method": "trade",
+            "team": "BRK"
+          }
+        ]
+      },
+      "fields": [
+        "team",
+        "acquisitionHistory"
+      ]
+    },
+    {
+      "before": {
+        "name": "Trey Murphy III",
+        "team": "NOP",
+        "salary": {
+          "2026-27": 27000000,
+          "2027-28": 29000000,
+          "2028-29": 31000000
+        },
+        "options": {},
+        "cashSalary": {
+          "2026-27": 27000000,
+          "2027-28": 29000000,
+          "2028-29": 31000000
+        },
+        "guaranteed": {
+          "2026-27": 27000000,
+          "2027-28": 29000000,
+          "2028-29": 31000000
+        },
+        "likelyIncentives": {
+          "2026-27": 0,
+          "2027-28": 0,
+          "2028-29": 0
+        },
+        "optionExercised": {},
+        "acquiredMethod": "Trade"
+      },
+      "after": {
+        "name": "Trey Murphy III",
+        "team": "BRK",
+        "salary": {
+          "2026-27": 27000000,
+          "2027-28": 29000000,
+          "2028-29": 31000000
+        },
+        "options": {},
+        "cashSalary": {
+          "2026-27": 27000000,
+          "2027-28": 29000000,
+          "2028-29": 31000000
+        },
+        "guaranteed": {
+          "2026-27": 27000000,
+          "2027-28": 29000000,
+          "2028-29": 31000000
+        },
+        "likelyIncentives": {
+          "2026-27": 0,
+          "2027-28": 0,
+          "2028-29": 0
+        },
+        "optionExercised": {},
+        "acquiredMethod": "Trade",
+        "acquisitionHistory": [
+          {
+            "date": "2026-12-11",
+            "method": "trade",
+            "team": "BRK"
+          }
+        ]
+      },
+      "fields": [
+        "team",
+        "acquisitionHistory"
+      ]
+    },
+    {
+      "before": {
+        "name": "Michael Porter Jr.",
+        "team": "BRK",
+        "salary": {
+          "2026-27": 40806150
+        },
+        "options": {},
+        "cashSalary": {
+          "2026-27": 40806150
+        },
+        "guaranteed": {
+          "2026-27": 40806150
+        },
+        "likelyIncentives": {
+          "2026-27": 0
+        },
+        "optionExercised": {},
+        "acquiredMethod": "Trade"
+      },
+      "after": {
+        "name": "Michael Porter Jr.",
+        "team": "NOP",
+        "salary": {
+          "2026-27": 40806150
+        },
+        "options": {},
+        "cashSalary": {
+          "2026-27": 40806150
+        },
+        "guaranteed": {
+          "2026-27": 40806150
+        },
+        "likelyIncentives": {
+          "2026-27": 0
+        },
+        "optionExercised": {},
+        "acquiredMethod": "Trade",
+        "acquisitionHistory": [
+          {
+            "date": "2026-12-11",
+            "method": "trade",
+            "team": "NOP"
+          }
+        ]
+      },
+      "fields": [
+        "team",
+        "acquisitionHistory"
+      ]
+    },
+    {
+      "before": {
+        "name": "Terance Mann",
+        "team": "BRK",
+        "salary": {
+          "2026-27": 15500000,
+          "2027-28": 16000000
+        },
+        "options": {},
+        "cashSalary": {
+          "2026-27": 15500000,
+          "2027-28": 16000000
+        },
+        "guaranteed": {
+          "2026-27": 15500000,
+          "2027-28": 16000000
+        },
+        "likelyIncentives": {
+          "2026-27": 0,
+          "2027-28": 0
+        },
+        "optionExercised": {},
+        "acquiredMethod": "Trade"
+      },
+      "after": {
+        "name": "Terance Mann",
+        "team": "NOP",
+        "salary": {
+          "2026-27": 15500000,
+          "2027-28": 16000000
+        },
+        "options": {},
+        "cashSalary": {
+          "2026-27": 15500000,
+          "2027-28": 16000000
+        },
+        "guaranteed": {
+          "2026-27": 15500000,
+          "2027-28": 16000000
+        },
+        "likelyIncentives": {
+          "2026-27": 0,
+          "2027-28": 0
+        },
+        "optionExercised": {},
+        "acquiredMethod": "Trade",
+        "acquisitionHistory": [
+          {
+            "date": "2026-12-11",
+            "method": "trade",
+            "team": "NOP"
+          }
+        ]
+      },
+      "fields": [
+        "team",
+        "acquisitionHistory"
+      ]
+    }
+  ]
 }

@@ -1,5 +1,235 @@
 {
   "added": [],
   "removed": [],
-  "changed": []
+  "changed": [
+    {
+      "before": {
+        "team": "BRK",
+        "season": "2026-27",
+        "deadMoney": [],
+        "capHolds": [
+          {
+            "label": "Tyson Etienne",
+            "amount": 2200000,
+            "kind": "free-agent",
+            "birdRights": "early-bird"
+          },
+          {
+            "label": "E.J. Liddell",
+            "amount": 2200000,
+            "kind": "free-agent",
+            "birdRights": "non-bird"
+          },
+          {
+            "label": "Ochai Agbaji",
+            "amount": 19200000,
+            "kind": "free-agent"
+          }
+        ],
+        "salaryCap": 165000000,
+        "taxLine": 201000000,
+        "firstApron": 209000000,
+        "secondApron": 222000000,
+        "exceptionsUsed": {
+          "roomMLE": {
+            "signings": [],
+            "remaining": 9366000
+          }
+        },
+        "cashLedger": {
+          "availableToSend": 6644000,
+          "availableToReceive": 4464000
+        },
+        "apronAddon": 0
+      },
+      "after": {
+        "team": "BRK",
+        "season": "2026-27",
+        "deadMoney": [],
+        "capHolds": [
+          {
+            "label": "Tyson Etienne",
+            "amount": 2200000,
+            "kind": "free-agent",
+            "birdRights": "early-bird"
+          },
+          {
+            "label": "E.J. Liddell",
+            "amount": 2200000,
+            "kind": "free-agent",
+            "birdRights": "non-bird"
+          },
+          {
+            "label": "Ochai Agbaji",
+            "amount": 19200000,
+            "kind": "free-agent"
+          }
+        ],
+        "salaryCap": 165000000,
+        "taxLine": 201000000,
+        "firstApron": 209000000,
+        "secondApron": 222000000,
+        "exceptionsUsed": {
+          "roomMLE": {
+            "signings": [],
+            "remaining": 9366000
+          }
+        },
+        "cashLedger": {
+          "availableToSend": 6644000,
+          "availableToReceive": 4464000
+        },
+        "apronAddon": 4250000
+      },
+      "fields": [
+        "apronAddon"
+      ]
+    },
+    {
+      "before": {
+        "team": "NOP",
+        "season": "2026-27",
+        "deadMoney": [],
+        "capHolds": [
+          {
+            "label": "Hunter Dickinson",
+            "amount": 2200000,
+            "kind": "free-agent"
+          },
+          {
+            "label": "Josh Oduro",
+            "amount": 2200000,
+            "kind": "free-agent",
+            "birdRights": "early-bird"
+          },
+          {
+            "label": "Trey Alexander",
+            "amount": 2200000,
+            "kind": "free-agent"
+          },
+          {
+            "label": "Elfrid Payton",
+            "amount": 2500000,
+            "kind": "free-agent"
+          }
+        ],
+        "salaryCap": 165000000,
+        "taxLine": 201000000,
+        "firstApron": 209000000,
+        "secondApron": 222000000,
+        "heldTPEs": [
+          {
+            "id": "NOP-jose-alvarado-2026-02-05",
+            "amount": 4500000,
+            "expires": "2027-02-05",
+            "fromPlayer": "Jose Alvarado"
+          },
+          {
+            "id": "NOP-jordan-hawkins-2026-09-08",
+            "amount": 7021895,
+            "expires": "2027-09-08",
+            "fromPlayer": "Jordan Hawkins"
+          }
+        ],
+        "hardCapped": {
+          "apron": 1,
+          "trigger": "Trade Salary Acquired: Sep 8 trade Dec 3 trade"
+        },
+        "exceptionsUsed": {
+          "nonTaxpayerMLE": {
+            "signings": [
+              {
+                "player": "Bennedict Mathurin",
+                "amount": 7500000
+              }
+            ],
+            "remaining": 4845052
+          },
+          "biAnnual": {
+            "signings": [],
+            "remaining": 4845052
+          }
+        },
+        "cashLedger": {
+          "availableToSend": 7964000,
+          "availableToReceive": 7575000
+        },
+        "apronAddon": 4482804
+      },
+      "after": {
+        "team": "NOP",
+        "season": "2026-27",
+        "deadMoney": [],
+        "capHolds": [
+          {
+            "label": "Hunter Dickinson",
+            "amount": 2200000,
+            "kind": "free-agent"
+          },
+          {
+            "label": "Josh Oduro",
+            "amount": 2200000,
+            "kind": "free-agent",
+            "birdRights": "early-bird"
+          },
+          {
+            "label": "Trey Alexander",
+            "amount": 2200000,
+            "kind": "free-agent"
+          },
+          {
+            "label": "Elfrid Payton",
+            "amount": 2500000,
+            "kind": "free-agent"
+          }
+        ],
+        "salaryCap": 165000000,
+        "taxLine": 201000000,
+        "firstApron": 209000000,
+        "secondApron": 222000000,
+        "heldTPEs": [
+          {
+            "id": "NOP-jose-alvarado-2026-02-05",
+            "amount": 4500000,
+            "expires": "2027-02-05",
+            "fromPlayer": "Jose Alvarado"
+          },
+          {
+            "id": "NOP-jordan-hawkins-2026-09-08",
+            "amount": 7021895,
+            "expires": "2027-09-08",
+            "fromPlayer": "Jordan Hawkins"
+          }
+        ],
+        "hardCapped": {
+          "apron": 1,
+          "trigger": "Trade Salary Acquired: Sep 8 trade Dec 3 trade"
+        },
+        "exceptionsUsed": {
+          "nonTaxpayerMLE": {
+            "signings": [
+              {
+                "player": "Bennedict Mathurin",
+                "amount": 7500000
+              }
+            ],
+            "remaining": 7544000
+          },
+          "biAnnual": {
+            "signings": [],
+            "remaining": 5477000
+          }
+        },
+        "cashLedger": {
+          "availableToSend": 7964000,
+          "availableToReceive": 7575000
+        },
+        "apronAddon": 232804
+      },
+      "fields": [
+        "exceptionsUsed",
+        "apronAddon"
+      ]
+    }
+  ]
 }

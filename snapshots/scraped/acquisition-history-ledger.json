@@ -12525,5 +12525,33 @@
    "method": "free-agent",
    "team": "WAS"
   }
+ ],
+ "jordan poole": [
+  {
+   "date": "2026-12-11",
+   "method": "trade",
+   "team": "BRK"
+  }
+ ],
+ "trey murphy": [
+  {
+   "date": "2026-12-11",
+   "method": "trade",
+   "team": "BRK"
+  }
+ ],
+ "terance mann": [
+  {
+   "date": "2026-12-11",
+   "method": "trade",
+   "team": "NOP"
+  }
+ ],
+ "michael porter": [
+  {
+   "date": "2026-12-11",
+   "method": "trade",
+   "team": "NOP"
+  }
  ]
 }
