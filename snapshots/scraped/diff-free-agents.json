@@ -1,5 +1,25 @@
 {
   "added": [],
   "removed": [],
-  "changed": []
+  "changed": [
+    {
+      "before": {
+        "name": "Reece Beekman",
+        "position": "PG",
+        "priorTeam": "WAS",
+        "faType": "U",
+        "birdRights": "non-bird"
+      },
+      "after": {
+        "name": "Reece Beekman",
+        "position": "PG",
+        "priorTeam": "WAS",
+        "faType": "U",
+        "birdRights": null
+      },
+      "fields": [
+        "birdRights"
+      ]
+    }
+  ]
 }
