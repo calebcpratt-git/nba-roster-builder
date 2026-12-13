@@ -42,7 +42,7 @@ export const FREE_AGENT_POOL: FreeAgentPoolEntry[] = [
   { name: 'Tamar Bates', priorTeam: 'UTA', faType: 'unrestricted', position: 'SG' },
   { name: 'Nicolas Batum', priorTeam: 'LAC', faType: 'unrestricted', birdRights: 'early-bird', position: 'SG/SF' },
   { name: 'MarJon Beauchamp', priorTeam: 'PHI', faType: 'unrestricted', birdRights: 'non-bird', position: 'SF' },
-  { name: 'Reece Beekman', priorTeam: 'WAS', faType: 'unrestricted', birdRights: 'non-bird', position: 'PG' },
+  { name: 'Reece Beekman', priorTeam: 'WAS', faType: 'unrestricted', position: 'PG' },
   { name: 'Jules Bernard', priorTeam: 'MIN', faType: 'unrestricted', position: 'SG' },
   { name: 'Giorgi Bezhanishvili', priorTeam: 'ATL', faType: 'unrestricted', position: 'PF' },
   { name: 'Bismack Biyombo', priorTeam: 'SAS', faType: 'unrestricted', birdRights: 'early-bird', position: 'PF/C' },
