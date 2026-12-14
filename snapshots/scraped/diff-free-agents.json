@@ -1,25 +1,13 @@
 {
   "added": [],
-  "removed": [],
-  "changed": [
+  "removed": [
     {
-      "before": {
-        "name": "Reece Beekman",
-        "position": "PG",
-        "priorTeam": "WAS",
-        "faType": "U",
-        "birdRights": "non-bird"
-      },
-      "after": {
-        "name": "Reece Beekman",
-        "position": "PG",
-        "priorTeam": "WAS",
-        "faType": "U",
-        "birdRights": null
-      },
-      "fields": [
-        "birdRights"
-      ]
+      "name": "Drew Peterson",
+      "position": "PF",
+      "priorTeam": "CHI",
+      "faType": "U",
+      "birdRights": null
     }
-  ]
+  ],
+  "changed": []
 }

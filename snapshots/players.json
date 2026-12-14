@@ -2861,6 +2861,37 @@
     }
   },
   {
+    "name": "Drew Peterson",
+    "team": "CHI",
+    "salary": {
+      "2026-27": 1689256
+    },
+    "options": {},
+    "cashSalary": {
+      "2026-27": 1750018
+    },
+    "guaranteed": {
+      "2026-27": 0
+    },
+    "likelyIncentives": {
+      "2026-27": 0
+    },
+    "optionExercised": {},
+    "acquiredMethod": "Signed",
+    "acquisitionHistory": [
+      {
+        "date": "2026-09-25",
+        "method": "free-agent",
+        "team": "CHI"
+      },
+      {
+        "date": "2026-12-13",
+        "method": "free-agent",
+        "team": "CHI"
+      }
+    ]
+  },
+  {
     "name": "Tobe Awaka",
     "team": "CHI",
     "salary": {
