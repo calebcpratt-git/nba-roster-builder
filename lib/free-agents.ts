@@ -259,7 +259,6 @@ export const FREE_AGENT_POOL: FreeAgentPoolEntry[] = [
   { name: 'Cameron Payne', priorTeam: 'PHI', faType: 'unrestricted', position: 'PG' },
   { name: 'Elfrid Payton', priorTeam: 'SAC', faType: 'unrestricted', position: 'SG' },
   { name: 'Taelon Peter', priorTeam: 'SAS', faType: 'unrestricted', position: 'PG' },
-  { name: 'Drew Peterson', priorTeam: 'CHI', faType: 'unrestricted', position: 'PF' },
   { name: 'Mason Plumlee', priorTeam: 'SAC', faType: 'unrestricted', position: 'PF' },
   { name: 'John Poulakidas', priorTeam: 'DAL', faType: 'unrestricted', position: 'SG' },
   { name: 'Dwight Powell', priorTeam: 'DAL', faType: 'unrestricted', position: 'F-C' },

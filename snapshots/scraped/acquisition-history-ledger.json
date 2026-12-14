@@ -12553,5 +12553,17 @@
    "method": "trade",
    "team": "NOP"
   }
+ ],
+ "drew peterson": [
+  {
+   "date": "2026-12-13",
+   "method": "free-agent",
+   "team": "CHI"
+  },
+  {
+   "date": "2026-09-25",
+   "method": "free-agent",
+   "team": "CHI"
+  }
  ]
 }

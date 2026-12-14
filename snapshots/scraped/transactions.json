@@ -1065,6 +1065,19 @@
  },
  {
   "bbrefId": null,
+  "name": "Drew Peterson",
+  "date": "2026-12-13",
+  "dateRaw": "Dec 13, 2026",
+  "method": "free-agent",
+  "toTeams": [
+   "CHI"
+  ],
+  "fromTeams": [],
+  "text": "Signed to Veteran Contract",
+  "flags": []
+ },
+ {
+  "bbrefId": null,
   "name": "Orlando Robinson",
   "date": "2026-11-13",
   "dateRaw": "Nov 13, 2026",
