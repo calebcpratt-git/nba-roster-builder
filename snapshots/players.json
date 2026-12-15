@@ -2889,7 +2889,12 @@
         "method": "free-agent",
         "team": "CHI"
       }
-    ]
+    ],
+    "guarantees": {
+      "2026-27": {
+        "status": "non-guaranteed"
+      }
+    }
   },
   {
     "name": "Tobe Awaka",
@@ -16888,17 +16893,21 @@
     "name": "John Ukomadu",
     "team": "WAS",
     "salary": {
-      "2026-27": 0
+      "2026-27": 0,
+      "2027-28": 0
     },
     "options": {},
     "cashSalary": {
-      "2026-27": 491604
+      "2026-27": 487703,
+      "2027-28": 716081
     },
     "guaranteed": {
-      "2026-27": 0
+      "2026-27": 0,
+      "2027-28": 0
     },
     "likelyIncentives": {
-      "2026-27": 0
+      "2026-27": 0,
+      "2027-28": 0
     },
     "optionExercised": {},
     "contractType": "two-way",
@@ -16911,6 +16920,11 @@
       },
       {
         "date": "2026-12-07",
+        "method": "free-agent",
+        "team": "WAS"
+      },
+      {
+        "date": "2026-12-08",
         "method": "free-agent",
         "team": "WAS"
       }
