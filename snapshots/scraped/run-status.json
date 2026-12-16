@@ -78,13 +78,13 @@
     "newByCategory": {},
     "newRecords": {}
   },
-  "generatedAt": "2026-12-16T05:00:41.108Z",
+  "generatedAt": "2026-12-16T20:13:40.772Z",
   "warnings": [],
   "diffSummaries": [
-    "players: +0 -0 ~1 (of 526)",
+    "players: +0 -0 ~0 (of 526)",
     "draft-picks: +0 -0 ~0 (of 527)",
     "contract-details: +0 -0 ~0 (of 518)",
-    "team-cap-state: +0 -0 ~10 (of 150)",
+    "team-cap-state: +0 -0 ~0 (of 150)",
     "free-agents: +0 -0 ~0 (of 343)",
     "awards: +0 -0 ~0 (of 79)"
   ],
