@@ -32,25 +32,38 @@
             "method": "free-agent",
             "team": "CHI"
           }
-        ]
+        ],
+        "guarantees": {
+          "2026-27": {
+            "status": "non-guaranteed"
+          }
+        }
       },
       "after": {
         "name": "Drew Peterson",
         "team": "CHI",
         "salary": {
-          "2026-27": 1689256
+          "2026-27": 1750018,
+          "2027-28": 2756912
         },
-        "options": {},
+        "options": {
+          "2027-28": "Team"
+        },
         "cashSalary": {
-          "2026-27": 1750018
+          "2026-27": 1750018,
+          "2027-28": 2756912
         },
         "guaranteed": {
-          "2026-27": 0
+          "2026-27": 0,
+          "2027-28": 0
         },
         "likelyIncentives": {
-          "2026-27": 0
+          "2026-27": 0,
+          "2027-28": 0
         },
-        "optionExercised": {},
+        "optionExercised": {
+          "2027-28": false
+        },
         "acquiredMethod": "Signed",
         "acquisitionHistory": [
           {
@@ -71,89 +84,12 @@
         }
       },
       "fields": [
-        "guarantees"
-      ]
-    },
-    {
-      "before": {
-        "name": "John Ukomadu",
-        "team": "WAS",
-        "salary": {
-          "2026-27": 0
-        },
-        "options": {},
-        "cashSalary": {
-          "2026-27": 491604
-        },
-        "guaranteed": {
-          "2026-27": 0
-        },
-        "likelyIncentives": {
-          "2026-27": 0
-        },
-        "optionExercised": {},
-        "contractType": "two-way",
-        "acquiredMethod": "Signed",
-        "acquisitionHistory": [
-          {
-            "date": "2026-09-27",
-            "method": "free-agent",
-            "team": "DET"
-          },
-          {
-            "date": "2026-12-07",
-            "method": "free-agent",
-            "team": "WAS"
-          }
-        ]
-      },
-      "after": {
-        "name": "John Ukomadu",
-        "team": "WAS",
-        "salary": {
-          "2026-27": 0,
-          "2027-28": 0
-        },
-        "options": {},
-        "cashSalary": {
-          "2026-27": 487703,
-          "2027-28": 716081
-        },
-        "guaranteed": {
-          "2026-27": 0,
-          "2027-28": 0
-        },
-        "likelyIncentives": {
-          "2026-27": 0,
-          "2027-28": 0
-        },
-        "optionExercised": {},
-        "contractType": "two-way",
-        "acquiredMethod": "Signed",
-        "acquisitionHistory": [
-          {
-            "date": "2026-09-27",
-            "method": "free-agent",
-            "team": "DET"
-          },
-          {
-            "date": "2026-12-07",
-            "method": "free-agent",
-            "team": "WAS"
-          },
-          {
-            "date": "2026-12-08",
-            "method": "free-agent",
-            "team": "WAS"
-          }
-        ]
-      },
-      "fields": [
         "salary",
+        "options",
         "cashSalary",
         "guaranteed",
         "likelyIncentives",
-        "acquisitionHistory"
+        "optionExercised"
       ]
     }
   ]
