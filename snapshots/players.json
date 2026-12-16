@@ -2864,19 +2864,27 @@
     "name": "Drew Peterson",
     "team": "CHI",
     "salary": {
-      "2026-27": 1689256
+      "2026-27": 1750018,
+      "2027-28": 2756912
     },
-    "options": {},
+    "options": {
+      "2027-28": "Team"
+    },
     "cashSalary": {
-      "2026-27": 1750018
+      "2026-27": 1750018,
+      "2027-28": 2756912
     },
     "guaranteed": {
-      "2026-27": 0
+      "2026-27": 0,
+      "2027-28": 0
     },
     "likelyIncentives": {
-      "2026-27": 0
+      "2026-27": 0,
+      "2027-28": 0
     },
-    "optionExercised": {},
+    "optionExercised": {
+      "2027-28": false
+    },
     "acquiredMethod": "Signed",
     "acquisitionHistory": [
       {
