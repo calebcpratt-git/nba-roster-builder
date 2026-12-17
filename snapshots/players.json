@@ -4234,37 +4234,6 @@
     "acquiredMethod": "Draft"
   },
   {
-    "name": "Aaron Gordon",
-    "team": "DEN",
-    "salary": {
-      "2026-27": 31978037,
-      "2027-28": 34536280,
-      "2028-29": 37094523
-    },
-    "options": {
-      "2028-29": "Player"
-    },
-    "cashSalary": {
-      "2026-27": 31978037,
-      "2027-28": 34536280,
-      "2028-29": 37094523
-    },
-    "guaranteed": {
-      "2026-27": 31978037,
-      "2027-28": 34536280,
-      "2028-29": 37094523
-    },
-    "likelyIncentives": {
-      "2026-27": 0,
-      "2027-28": 0,
-      "2028-29": 0
-    },
-    "optionExercised": {
-      "2028-29": false
-    },
-    "acquiredMethod": "Trade"
-  },
-  {
     "name": "Cameron Johnson",
     "team": "DEN",
     "salary": {
@@ -4319,22 +4288,22 @@
     "acquiredMethod": "Draft"
   },
   {
-    "name": "Zeke Nnaji",
+    "name": "Rui Hachimura",
     "team": "DEN",
     "salary": {
-      "2026-27": 7466667,
-      "2027-28": 7466667
+      "2026-27": 14000000,
+      "2027-28": 14000000
     },
     "options": {
-      "2027-28": "Player"
+      "2027-28": "Team"
     },
     "cashSalary": {
-      "2026-27": 7466667,
-      "2027-28": 7466667
+      "2026-27": 14000000,
+      "2027-28": 14000000
     },
     "guaranteed": {
-      "2026-27": 7466667,
-      "2027-28": 7466667
+      "2026-27": 14000000,
+      "2027-28": 0
     },
     "likelyIncentives": {
       "2026-27": 0,
@@ -4343,7 +4312,45 @@
     "optionExercised": {
       "2027-28": false
     },
-    "acquiredMethod": "Draft"
+    "acquiredMethod": "Trade",
+    "acquisitionHistory": [
+      {
+        "date": "2026-07-06",
+        "method": "free-agent",
+        "team": "LAC"
+      },
+      {
+        "date": "2026-12-16",
+        "method": "trade",
+        "team": "DEN"
+      }
+    ]
+  },
+  {
+    "name": "Derrick Jones Jr.",
+    "team": "DEN",
+    "salary": {
+      "2026-27": 10476190
+    },
+    "options": {},
+    "cashSalary": {
+      "2026-27": 10476190
+    },
+    "guaranteed": {
+      "2026-27": 10476190
+    },
+    "likelyIncentives": {
+      "2026-27": 0
+    },
+    "optionExercised": {},
+    "acquiredMethod": "Trade",
+    "acquisitionHistory": [
+      {
+        "date": "2026-12-16",
+        "method": "trade",
+        "team": "DEN"
+      }
+    ]
   },
   {
     "name": "Spencer Jones",
@@ -4374,6 +4381,38 @@
         "team": "DEN"
       }
     ]
+  },
+  {
+    "name": "Kris Dunn",
+    "team": "DEN",
+    "salary": {
+      "2026-27": 5684800
+    },
+    "options": {},
+    "cashSalary": {
+      "2026-27": 5684800
+    },
+    "guaranteed": {
+      "2026-27": 5684800
+    },
+    "likelyIncentives": {
+      "2026-27": 0
+    },
+    "optionExercised": {},
+    "acquiredMethod": "Trade",
+    "acquisitionHistory": [
+      {
+        "date": "2026-12-16",
+        "method": "trade",
+        "team": "DEN"
+      }
+    ],
+    "guarantees": {
+      "2026-27": {
+        "status": "non-guaranteed",
+        "guaranteeDate": "2026-06-30"
+      }
+    }
   },
   {
     "name": "Julian Strawther",
@@ -6921,6 +6960,44 @@
     ]
   },
   {
+    "name": "Aaron Gordon",
+    "team": "LAC",
+    "salary": {
+      "2026-27": 31978037,
+      "2027-28": 34536280,
+      "2028-29": 37094523
+    },
+    "options": {
+      "2028-29": "Player"
+    },
+    "cashSalary": {
+      "2026-27": 31978037,
+      "2027-28": 34536280,
+      "2028-29": 37094523
+    },
+    "guaranteed": {
+      "2026-27": 31978037,
+      "2027-28": 34536280,
+      "2028-29": 37094523
+    },
+    "likelyIncentives": {
+      "2026-27": 0,
+      "2027-28": 0,
+      "2028-29": 0
+    },
+    "optionExercised": {
+      "2028-29": false
+    },
+    "acquiredMethod": "Trade",
+    "acquisitionHistory": [
+      {
+        "date": "2026-12-16",
+        "method": "trade",
+        "team": "LAC"
+      }
+    ]
+  },
+  {
     "name": "Max Strus",
     "team": "LAC",
     "salary": {
@@ -6950,59 +7027,6 @@
         "team": "LAC"
       }
     ]
-  },
-  {
-    "name": "Rui Hachimura",
-    "team": "LAC",
-    "salary": {
-      "2026-27": 14000000,
-      "2027-28": 14000000
-    },
-    "options": {
-      "2027-28": "Team"
-    },
-    "cashSalary": {
-      "2026-27": 14000000,
-      "2027-28": 14000000
-    },
-    "guaranteed": {
-      "2026-27": 14000000,
-      "2027-28": 0
-    },
-    "likelyIncentives": {
-      "2026-27": 0,
-      "2027-28": 0
-    },
-    "optionExercised": {
-      "2027-28": false
-    },
-    "acquiredMethod": "Signed",
-    "acquisitionHistory": [
-      {
-        "date": "2026-07-06",
-        "method": "free-agent",
-        "team": "LAC"
-      }
-    ]
-  },
-  {
-    "name": "Derrick Jones Jr.",
-    "team": "LAC",
-    "salary": {
-      "2026-27": 10476190
-    },
-    "options": {},
-    "cashSalary": {
-      "2026-27": 10476190
-    },
-    "guaranteed": {
-      "2026-27": 10476190
-    },
-    "likelyIncentives": {
-      "2026-27": 0
-    },
-    "optionExercised": {},
-    "acquiredMethod": "Signed"
   },
   {
     "name": "Keaton Wagler",
@@ -7073,6 +7097,40 @@
       "2026-27": true
     },
     "acquiredMethod": "Signed"
+  },
+  {
+    "name": "Zeke Nnaji",
+    "team": "LAC",
+    "salary": {
+      "2026-27": 7466667,
+      "2027-28": 7466667
+    },
+    "options": {
+      "2027-28": "Player"
+    },
+    "cashSalary": {
+      "2026-27": 7466667,
+      "2027-28": 7466667
+    },
+    "guaranteed": {
+      "2026-27": 7466667,
+      "2027-28": 7466667
+    },
+    "likelyIncentives": {
+      "2026-27": 0,
+      "2027-28": 0
+    },
+    "optionExercised": {
+      "2027-28": false
+    },
+    "acquiredMethod": "Trade",
+    "acquisitionHistory": [
+      {
+        "date": "2026-12-16",
+        "method": "trade",
+        "team": "LAC"
+      }
+    ]
   },
   {
     "name": "Gradey Dick",
@@ -7163,31 +7221,6 @@
         "status": "partial",
         "amount": 3212400,
         "guaranteeDate": "2026-08-18"
-      }
-    }
-  },
-  {
-    "name": "Kris Dunn",
-    "team": "LAC",
-    "salary": {
-      "2026-27": 5684800
-    },
-    "options": {},
-    "cashSalary": {
-      "2026-27": 5684800
-    },
-    "guaranteed": {
-      "2026-27": 5684800
-    },
-    "likelyIncentives": {
-      "2026-27": 0
-    },
-    "optionExercised": {},
-    "acquiredMethod": "Trade",
-    "guarantees": {
-      "2026-27": {
-        "status": "non-guaranteed",
-        "guaranteeDate": "2026-06-30"
       }
     }
   },

@@ -2198,14 +2198,23 @@
     }
   },
   {
-    "name": "Zeke Nnaji",
-    "signedUnder": "bird",
+    "name": "Rui Hachimura",
     "incentives": {
       "2026-27": {
         "likely": 0,
         "unlikely": 0
       },
       "2027-28": {
+        "likely": 0,
+        "unlikely": 0
+      }
+    },
+    "signedUnder": "non-taxpayer-mle"
+  },
+  {
+    "name": "Derrick Jones Jr.",
+    "incentives": {
+      "2026-27": {
         "likely": 0,
         "unlikely": 0
       }
@@ -2220,6 +2229,16 @@
         "unlikely": 0
       },
       "2027-28": {
+        "likely": 0,
+        "unlikely": 0
+      }
+    }
+  },
+  {
+    "name": "Kris Dunn",
+    "signedUnder": "early-bird",
+    "incentives": {
+      "2026-27": {
         "likely": 0,
         "unlikely": 0
       }
@@ -3257,29 +3276,6 @@
     }
   },
   {
-    "name": "Rui Hachimura",
-    "incentives": {
-      "2026-27": {
-        "likely": 0,
-        "unlikely": 0
-      },
-      "2027-28": {
-        "likely": 0,
-        "unlikely": 0
-      }
-    },
-    "signedUnder": "non-taxpayer-mle"
-  },
-  {
-    "name": "Derrick Jones Jr.",
-    "incentives": {
-      "2026-27": {
-        "likely": 0,
-        "unlikely": 0
-      }
-    }
-  },
-  {
     "name": "Keaton Wagler",
     "signedUnder": "rookie-scale",
     "incentives": {
@@ -3311,6 +3307,20 @@
     }
   },
   {
+    "name": "Zeke Nnaji",
+    "signedUnder": "bird",
+    "incentives": {
+      "2026-27": {
+        "likely": 0,
+        "unlikely": 0
+      },
+      "2027-28": {
+        "likely": 0,
+        "unlikely": 0
+      }
+    }
+  },
+  {
     "name": "Gradey Dick",
     "signedUnder": "rookie-scale",
     "incentives": {
@@ -3329,16 +3339,6 @@
         "unlikely": 0
       },
       "2027-28": {
-        "likely": 0,
-        "unlikely": 0
-      }
-    }
-  },
-  {
-    "name": "Kris Dunn",
-    "signedUnder": "early-bird",
-    "incentives": {
-      "2026-27": {
         "likely": 0,
         "unlikely": 0
       }

@@ -10631,6 +10631,11 @@
    "date": "2026-07-06",
    "method": "free-agent",
    "team": "LAC"
+  },
+  {
+   "date": "2026-12-16",
+   "method": "trade",
+   "team": "DEN"
   }
  ],
  "keaton wagler": [
@@ -12569,6 +12574,34 @@
    "date": "2026-09-25",
    "method": "free-agent",
    "team": "CHI"
+  }
+ ],
+ "kris dunn": [
+  {
+   "date": "2026-12-16",
+   "method": "trade",
+   "team": "DEN"
+  }
+ ],
+ "derrick jones": [
+  {
+   "date": "2026-12-16",
+   "method": "trade",
+   "team": "DEN"
+  }
+ ],
+ "zeke nnaji": [
+  {
+   "date": "2026-12-16",
+   "method": "trade",
+   "team": "LAC"
+  }
+ ],
+ "aaron gordon": [
+  {
+   "date": "2026-12-16",
+   "method": "trade",
+   "team": "LAC"
   }
  ]
 }

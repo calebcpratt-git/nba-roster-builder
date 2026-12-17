@@ -1791,24 +1791,6 @@
    }
   }
  },
- "aaron gordon": {
-  "team": "DEN",
-  "signedUnder": "bird",
-  "incentives": {
-   "2026-27": {
-    "likely": 0,
-    "unlikely": 1680000
-   },
-   "2027-28": {
-    "likely": 0,
-    "unlikely": 1814400
-   },
-   "2028-29": {
-    "likely": 0,
-    "unlikely": 1948800
-   }
-  }
- },
  "cameron johnson": {
   "team": "DEN",
   "signedUnder": "bird",
@@ -1845,15 +1827,25 @@
    }
   }
  },
- "zeke nnaji": {
+ "rui hachimura": {
   "team": "DEN",
-  "signedUnder": "bird",
+  "signedUnder": null,
   "incentives": {
    "2026-27": {
     "likely": 0,
     "unlikely": 0
    },
    "2027-28": {
+    "likely": 0,
+    "unlikely": 0
+   }
+  }
+ },
+ "derrick jones": {
+  "team": "DEN",
+  "signedUnder": null,
+  "incentives": {
+   "2026-27": {
     "likely": 0,
     "unlikely": 0
    }
@@ -1868,6 +1860,16 @@
     "unlikely": 0
    },
    "2027-28": {
+    "likely": 0,
+    "unlikely": 0
+   }
+  }
+ },
+ "kris dunn": {
+  "team": "DEN",
+  "signedUnder": "early-bird",
+  "incentives": {
+   "2026-27": {
     "likely": 0,
     "unlikely": 0
    }
@@ -2972,33 +2974,27 @@
    }
   }
  },
- "max strus": {
+ "aaron gordon": {
   "team": "LAC",
   "signedUnder": "bird",
   "incentives": {
    "2026-27": {
     "likely": 0,
-    "unlikely": 0
-   }
-  }
- },
- "rui hachimura": {
-  "team": "LAC",
-  "signedUnder": null,
-  "incentives": {
-   "2026-27": {
-    "likely": 0,
-    "unlikely": 0
+    "unlikely": 1680000
    },
    "2027-28": {
     "likely": 0,
-    "unlikely": 0
+    "unlikely": 1814400
+   },
+   "2028-29": {
+    "likely": 0,
+    "unlikely": 1948800
    }
   }
  },
- "derrick jones": {
+ "max strus": {
   "team": "LAC",
-  "signedUnder": null,
+  "signedUnder": "bird",
   "incentives": {
    "2026-27": {
     "likely": 0,
@@ -3038,6 +3034,20 @@
    }
   }
  },
+ "zeke nnaji": {
+  "team": "LAC",
+  "signedUnder": "bird",
+  "incentives": {
+   "2026-27": {
+    "likely": 0,
+    "unlikely": 0
+   },
+   "2027-28": {
+    "likely": 0,
+    "unlikely": 0
+   }
+  }
+ },
  "gradey dick": {
   "team": "LAC",
   "signedUnder": "rookie-scale",
@@ -3071,16 +3081,6 @@
     "unlikely": 0
    },
    "2027-28": {
-    "likely": 0,
-    "unlikely": 0
-   }
-  }
- },
- "kris dunn": {
-  "team": "LAC",
-  "signedUnder": "early-bird",
-  "incentives": {
-   "2026-27": {
     "likely": 0,
     "unlikely": 0
    }
