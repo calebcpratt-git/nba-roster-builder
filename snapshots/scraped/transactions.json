@@ -1917,6 +1917,51 @@
  },
  {
   "bbrefId": null,
+  "name": "Kris Dunn",
+  "date": "2026-12-16",
+  "dateRaw": "Dec 16, 2026",
+  "method": "trade",
+  "toTeams": [
+   "DEN"
+  ],
+  "fromTeams": [
+   "LAC"
+  ],
+  "text": "Traded from LAC",
+  "flags": []
+ },
+ {
+  "bbrefId": null,
+  "name": "Derrick Jones Jr.",
+  "date": "2026-12-16",
+  "dateRaw": "Dec 16, 2026",
+  "method": "trade",
+  "toTeams": [
+   "DEN"
+  ],
+  "fromTeams": [
+   "LAC"
+  ],
+  "text": "Traded from LAC",
+  "flags": []
+ },
+ {
+  "bbrefId": null,
+  "name": "Rui Hachimura",
+  "date": "2026-12-16",
+  "dateRaw": "Dec 16, 2026",
+  "method": "trade",
+  "toTeams": [
+   "DEN"
+  ],
+  "fromTeams": [
+   "LAC"
+  ],
+  "text": "Traded from LAC",
+  "flags": []
+ },
+ {
+  "bbrefId": null,
   "name": "Steven Crowl",
   "date": "2026-10-14",
   "dateRaw": "Oct 14, 2026",
@@ -2180,19 +2225,6 @@
  {
   "bbrefId": null,
   "name": "Tarris Reed Jr.",
-  "date": "2026-06-23",
-  "dateRaw": "Jun 23, 2026",
-  "method": "draft",
-  "toTeams": [
-   "DEN"
-  ],
-  "fromTeams": [],
-  "text": "Drafted",
-  "flags": []
- },
- {
-  "bbrefId": null,
-  "name": "Bryce Hopkins",
   "date": "2026-06-23",
   "dateRaw": "Jun 23, 2026",
   "method": "draft",
@@ -3244,6 +3276,36 @@
  },
  {
   "bbrefId": null,
+  "name": "Zeke Nnaji",
+  "date": "2026-12-16",
+  "dateRaw": "Dec 16, 2026",
+  "method": "trade",
+  "toTeams": [
+   "LAC"
+  ],
+  "fromTeams": [
+   "DEN"
+  ],
+  "text": "Traded from DEN",
+  "flags": []
+ },
+ {
+  "bbrefId": null,
+  "name": "Aaron Gordon",
+  "date": "2026-12-16",
+  "dateRaw": "Dec 16, 2026",
+  "method": "trade",
+  "toTeams": [
+   "LAC"
+  ],
+  "fromTeams": [
+   "DEN"
+  ],
+  "text": "Traded from DEN",
+  "flags": []
+ },
+ {
+  "bbrefId": null,
   "name": "Blake Wesley",
   "date": "2026-10-29",
   "dateRaw": "Oct 29, 2026",
@@ -3437,19 +3499,6 @@
   ],
   "fromTeams": [],
   "text": "Signed to Two-Way Contract",
-  "flags": []
- },
- {
-  "bbrefId": null,
-  "name": "Yuki Kawamura",
-  "date": "2026-08-08",
-  "dateRaw": "Aug 8, 2026",
-  "method": "free-agent",
-  "toTeams": [
-   "LAC"
-  ],
-  "fromTeams": [],
-  "text": "Signed to Exhibit 10",
   "flags": []
  },
  {

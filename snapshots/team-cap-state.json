@@ -1717,6 +1717,10 @@
       }
     ],
     "exceptionsUsed": {
+      "taxpayerMLE": {
+        "signings": [],
+        "remaining": 6064000
+      },
       "biAnnual": {
         "signings": [],
         "remaining": 0
@@ -1726,7 +1730,7 @@
       "availableToSend": 7964000,
       "availableToReceive": 7964000
     },
-    "apronAddon": 5617500
+    "apronAddon": 3937500
   },
   {
     "team": "DEN",
@@ -1798,7 +1802,7 @@
     "taxLine": 210499000,
     "firstApron": 219450000,
     "secondApron": 233100000,
-    "apronAddon": 1814400
+    "apronAddon": 0
   },
   {
     "team": "DEN",
@@ -1880,7 +1884,7 @@
     "taxLine": 221025000,
     "firstApron": 230423000,
     "secondApron": 244755000,
-    "apronAddon": 1948800
+    "apronAddon": 0
   },
   {
     "team": "DEN",
@@ -3293,7 +3297,7 @@
       "availableToSend": 0,
       "availableToReceive": 6464000
     },
-    "apronAddon": 0
+    "apronAddon": 1680000
   },
   {
     "team": "LAC",
@@ -3385,7 +3389,7 @@
     "taxLine": 210499000,
     "firstApron": 219450000,
     "secondApron": 233100000,
-    "apronAddon": 0
+    "apronAddon": 1814400
   },
   {
     "team": "LAC",
@@ -3437,7 +3441,7 @@
     "taxLine": 221025000,
     "firstApron": 230423000,
     "secondApron": 244755000,
-    "apronAddon": 0
+    "apronAddon": 1948800
   },
   {
     "team": "LAC",
