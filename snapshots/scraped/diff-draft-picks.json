@@ -2,32 +2,6 @@
   "added": [
     {
       "teamOwner": "Los Angeles Clippers",
-      "year": 2031,
-      "round": "First Round",
-      "teamFrom": "Cleveland Cavaliers",
-      "swapOwner": null,
-      "swapOption": null,
-      "protections": null,
-      "pickNumber": null,
-      "pickPool": null,
-      "rank": null
-    }
-  ],
-  "removed": [
-    {
-      "teamOwner": "Denver Nuggets",
-      "year": 2031,
-      "round": "First Round",
-      "teamFrom": "Cleveland Cavaliers",
-      "swapOwner": null,
-      "swapOption": null,
-      "protections": null,
-      "pickNumber": null,
-      "pickPool": null,
-      "rank": null
-    },
-    {
-      "teamOwner": "Denver Nuggets",
       "year": 2032,
       "round": "Second Round",
       "teamFrom": "Sacramento Kings",
@@ -39,5 +13,6 @@
       "rank": null
     }
   ],
+  "removed": [],
   "changed": []
 }
