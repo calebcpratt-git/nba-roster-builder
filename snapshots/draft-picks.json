@@ -2773,6 +2773,18 @@
   },
   {
     "teamOwner": "Los Angeles Clippers",
+    "year": 2032,
+    "round": "Second Round",
+    "teamFrom": "Sacramento Kings",
+    "swapOwner": null,
+    "swapOption": null,
+    "protections": null,
+    "pickNumber": null,
+    "pickPool": null,
+    "rank": null
+  },
+  {
+    "teamOwner": "Los Angeles Clippers",
     "year": 2033,
     "round": "First Round",
     "teamFrom": null,

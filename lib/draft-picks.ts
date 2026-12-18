@@ -302,6 +302,7 @@ export const DRAFT_PICKS: DraftPick[] = [
   { teamOwner: 'Los Angeles Clippers', year: 2031, round: 'Second Round', teamFrom: null, swapOwner: null, swapOption: null, protections: null, pickNumber: null, pickPool: null, rank: null },
   { teamOwner: 'Los Angeles Clippers', year: 2032, round: 'First Round', teamFrom: null, swapOwner: null, swapOption: null, protections: null, pickNumber: null, pickPool: '', rank: 'Forfeited' },
   { teamOwner: 'Los Angeles Clippers', year: 2032, round: 'Second Round', teamFrom: null, swapOwner: null, swapOption: null, protections: null, pickNumber: null, pickPool: null, rank: null },
+  { teamOwner: 'Los Angeles Clippers', year: 2032, round: 'Second Round', teamFrom: 'Sacramento Kings', swapOwner: null, swapOption: null, protections: null, pickNumber: null, pickPool: null, rank: null },
   { teamOwner: 'Los Angeles Clippers', year: 2033, round: 'First Round', teamFrom: null, swapOwner: null, swapOption: null, protections: null, pickNumber: null, pickPool: '', rank: 'Forfeited;' },
   { teamOwner: 'Los Angeles Clippers', year: 2033, round: 'First Round', teamFrom: 'Toronto Raptors', swapOwner: null, swapOption: null, protections: null, pickNumber: null, pickPool: null, rank: null },
   { teamOwner: 'Los Angeles Clippers', year: 2033, round: 'Second Round', teamFrom: null, swapOwner: null, swapOption: null, protections: null, pickNumber: null, pickPool: null, rank: null },
